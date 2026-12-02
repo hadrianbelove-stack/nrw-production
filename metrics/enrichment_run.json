@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-11-30T21:16:52.915172",
-  "movies_requested": 15,
-  "movies_enriched": 6,
-  "movies_deferred": 9,
+  "timestamp": "2026-12-02T05:45:41.168150",
+  "movies_requested": 29,
+  "movies_enriched": 19,
+  "movies_deferred": 10,
   "deferred_details": [
     {
       "title": "Receptions",
       "reason": "jw_revert:justwatch_no_match",
       "digital_date": "2026-11-20",
-      "discovered_at": "2026-11-30T20:57:59.804403",
+      "discovered_at": "2026-12-02T05:21:55.167038",
       "discovery_source": "provider_availability_check",
-      "revert_count": 12,
-      "first_reverted_at": "2026-11-30",
+      "revert_count": 13,
+      "first_reverted_at": "2026-12-02",
       "tmdb_platforms": [
         "Eventive"
       ]
@@ -20,10 +20,10 @@
       "title": "The River",
       "reason": "jw_revert:justwatch_no_match",
       "digital_date": "2026-11-17",
-      "discovered_at": "2026-11-30T20:58:00.196672",
+      "discovered_at": "2026-12-02T05:21:55.560850",
       "discovery_source": "tmdb_type4",
-      "revert_count": 18,
-      "first_reverted_at": "2026-11-30",
+      "revert_count": 19,
+      "first_reverted_at": "2026-12-02",
       "tmdb_platforms": [
         "Eventive"
       ]
@@ -32,10 +32,10 @@
       "title": "Fleas",
       "reason": "jw_revert:justwatch_no_match",
       "digital_date": "2026-11-10",
-      "discovered_at": "2026-11-30T20:58:00.676295",
+      "discovered_at": "2026-12-02T05:21:56.444107",
       "discovery_source": "provider_availability_check",
-      "revert_count": 24,
-      "first_reverted_at": "2026-11-30",
+      "revert_count": 25,
+      "first_reverted_at": "2026-12-02",
       "tmdb_platforms": [
         "Eventive"
       ]
@@ -44,10 +44,10 @@
       "title": "Honorable",
       "reason": "jw_revert:justwatch_no_match",
       "digital_date": "2026-10-28",
-      "discovered_at": "2026-11-30T20:58:01.116864",
+      "discovered_at": "2026-12-02T05:21:56.884593",
       "discovery_source": "provider_availability_check",
-      "revert_count": 34,
-      "first_reverted_at": "2026-11-30",
+      "revert_count": 35,
+      "first_reverted_at": "2026-12-02",
       "tmdb_platforms": [
         "Eventive"
       ]
@@ -56,10 +56,10 @@
       "title": "We Are Not Invisible: Doulas and the Work of Survival",
       "reason": "jw_revert:justwatch_no_match",
       "digital_date": "2026-10-11",
-      "discovered_at": "2026-11-30T20:58:01.620133",
+      "discovered_at": "2026-12-02T05:21:57.208999",
       "discovery_source": "provider_availability_check",
-      "revert_count": 50,
-      "first_reverted_at": "2026-11-30",
+      "revert_count": 51,
+      "first_reverted_at": "2026-12-02",
       "tmdb_platforms": [
         "Eventive"
       ]
@@ -68,10 +68,10 @@
       "title": "PHINDA",
       "reason": "jw_revert:justwatch_no_match",
       "digital_date": "2026-10-11",
-      "discovered_at": "2026-11-30T20:58:01.984517",
+      "discovered_at": "2026-12-02T05:21:57.633699",
       "discovery_source": "provider_availability_check",
-      "revert_count": 50,
-      "first_reverted_at": "2026-11-30",
+      "revert_count": 51,
+      "first_reverted_at": "2026-12-02",
       "tmdb_platforms": [
         "Eventive"
       ]
@@ -80,10 +80,10 @@
       "title": "Fork in the Road",
       "reason": "jw_revert:justwatch_no_match",
       "digital_date": "2026-10-10",
-      "discovered_at": "2026-11-30T20:58:02.354983",
+      "discovered_at": "2026-12-02T05:21:57.956418",
       "discovery_source": "provider_availability_check",
-      "revert_count": 51,
-      "first_reverted_at": "2026-11-30",
+      "revert_count": 52,
+      "first_reverted_at": "2026-12-02",
       "tmdb_platforms": [
         "Eventive"
       ]
@@ -92,10 +92,10 @@
       "title": "The Protectors",
       "reason": "jw_revert:justwatch_no_match",
       "digital_date": "2026-10-10",
-      "discovered_at": "2026-11-30T20:58:02.848464",
+      "discovered_at": "2026-12-02T05:21:58.277651",
       "discovery_source": "provider_availability_check",
-      "revert_count": 51,
-      "first_reverted_at": "2026-11-30",
+      "revert_count": 52,
+      "first_reverted_at": "2026-12-02",
       "tmdb_platforms": [
         "Eventive"
       ]
@@ -104,16 +104,26 @@
       "title": "Big Break",
       "reason": "jw_revert:justwatch_no_match",
       "digital_date": "2026-06-18",
-      "discovered_at": "2026-11-30T20:58:03.405418",
+      "discovered_at": "2026-12-02T05:21:58.829350",
       "discovery_source": "tmdb_type4",
-      "revert_count": 69,
-      "first_reverted_at": "2026-11-30",
+      "revert_count": 70,
+      "first_reverted_at": "2026-12-02",
       "tmdb_platforms": [
         "Eventive"
       ]
+    },
+    {
+      "title": "South Park: Post COVID",
+      "reason": "under_60min",
+      "digital_date": "2021-11-25",
+      "discovered_at": "2026-12-02T05:22:21.494997",
+      "discovery_source": "tmdb_type4",
+      "revert_count": 0,
+      "first_reverted_at": "",
+      "tmdb_platforms": []
     }
   ],
-  "enrichment_duration_seconds": 1109.38,
+  "enrichment_duration_seconds": 1377.31,
   "error_details": [],
   "total_errors": 0
 }
