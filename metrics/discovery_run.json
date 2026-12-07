@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T17:01:02.889216",
+  "timestamp": "2026-12-07T21:29:03.090474",
   "operation": "discover_availability",
   "scan_context": {
     "poll_all_tracking": true,
@@ -8,8 +8,8 @@
     "full_scan": true
   },
   "results": {
-    "polled": 18875,
-    "transitions": 14,
+    "polled": 18884,
+    "transitions": 15,
     "failed": 0,
     "rent_preorders_held": 0,
     "jw_healthy": true,
@@ -17,91 +17,97 @@
   },
   "transition_details": [
     {
-      "movie_id": "1860352",
-      "title": "Jagun Jagun 2 (War of Warriors)",
+      "movie_id": "1517721",
+      "title": "Sink",
       "source": "tmdb_type4",
-      "timestamp": "2026-12-06T17:00:43.315022"
-    },
-    {
-      "movie_id": "tv_328128",
-      "title": "Seveso: The Dioxin Disaster",
-      "source": "provider_availability_check",
-      "timestamp": "2026-12-06T17:00:44.115015"
+      "timestamp": "2026-12-07T21:28:45.266849"
     },
     {
       "movie_id": "1805759",
       "title": "The River",
       "source": "tmdb_type4",
-      "timestamp": "2026-12-06T17:00:44.978915"
+      "timestamp": "2026-12-07T21:28:45.853168"
     },
     {
       "movie_id": "1428591",
       "title": "Fleas",
       "source": "provider_availability_check",
-      "timestamp": "2026-12-06T17:00:45.385944"
+      "timestamp": "2026-12-07T21:28:46.237140"
     },
     {
       "movie_id": "1728610",
       "title": "Honorable",
       "source": "provider_availability_check",
-      "timestamp": "2026-12-06T17:00:45.653504"
+      "timestamp": "2026-12-07T21:28:46.529335"
     },
     {
       "movie_id": "1773847",
       "title": "We Are Not Invisible: Doulas and the Work of Survival",
       "source": "provider_availability_check",
-      "timestamp": "2026-12-06T17:00:46.155487"
+      "timestamp": "2026-12-07T21:28:46.914140"
     },
     {
       "movie_id": "1773797",
       "title": "PHINDA",
       "source": "provider_availability_check",
-      "timestamp": "2026-12-06T17:00:46.435676"
+      "timestamp": "2026-12-07T21:28:47.210082"
     },
     {
       "movie_id": "1592563",
       "title": "Fork in the Road",
       "source": "provider_availability_check",
-      "timestamp": "2026-12-06T17:00:46.857061"
+      "timestamp": "2026-12-07T21:28:47.495439"
     },
     {
       "movie_id": "1773808",
       "title": "The Protectors",
       "source": "provider_availability_check",
-      "timestamp": "2026-12-06T17:00:47.153560"
+      "timestamp": "2026-12-07T21:28:47.882353"
     },
     {
       "movie_id": "1711792",
       "title": "Big Break",
       "source": "tmdb_type4",
-      "timestamp": "2026-12-06T17:00:47.756047"
+      "timestamp": "2026-12-07T21:28:48.326501"
     },
     {
-      "movie_id": "1801870",
-      "title": "Second Chance Holiday",
+      "movie_id": "tv_313963",
+      "title": "The Masked Hearts",
       "source": "provider_availability_check",
-      "timestamp": "2026-12-06T17:00:52.936197"
+      "timestamp": "2026-12-07T21:28:48.833657"
     },
     {
-      "movie_id": "1799520",
-      "title": "Christmas from the Heart",
+      "movie_id": "1461294",
+      "title": "Red Bird",
       "source": "provider_availability_check",
-      "timestamp": "2026-12-06T17:00:58.166086"
+      "timestamp": "2026-12-07T21:28:55.085035"
     },
     {
-      "movie_id": "1122099",
-      "title": "The Ballad of Wallis Island",
-      "source": "tmdb_type4",
-      "timestamp": "2026-12-06T17:01:01.586010"
+      "movie_id": "1807600",
+      "title": "We\u2019re Getting Out of Here Alive",
+      "source": "provider_availability_check",
+      "timestamp": "2026-12-07T21:28:57.221328"
     },
     {
-      "movie_id": "1013601",
-      "title": "The Alto Knights",
+      "movie_id": "1815534",
+      "title": "The First Five Minutes... The Title Design Legacy of Dan Perri",
+      "source": "provider_availability_check",
+      "timestamp": "2026-12-07T21:28:58.294780"
+    },
+    {
+      "movie_id": "1799521",
+      "title": "Mending Hearts for Christmas",
+      "source": "provider_availability_check",
+      "timestamp": "2026-12-07T21:29:01.885430"
+    },
+    {
+      "movie_id": "857800",
+      "title": "Becoming Led Zeppelin",
       "source": "tmdb_type4",
-      "timestamp": "2026-12-06T17:01:02.216456"
+      "timestamp": "2026-12-07T21:29:02.409476"
     }
   ],
-  "total_transitions": 14,
+  "total_transitions": 15,
   "held_preorder_details": [],
   "captcha_block_titles": [],
   "api_errors": [
@@ -110,700 +116,700 @@
       "title": "The Tupac Tapes With Angie Martinez",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:39:48.282484"
+      "timestamp": "2026-12-07T21:08:32.350250"
     },
     {
       "movie_id": "1841630",
       "title": "The Absolute Debacle of 'Person of the Century'",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:39:50.060037"
+      "timestamp": "2026-12-07T21:08:35.151184"
     },
     {
       "movie_id": "1823808",
       "title": "The Body",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:39:53.418646"
+      "timestamp": "2026-12-07T21:08:38.213603"
     },
     {
       "movie_id": "1820046",
       "title": "Mystery Science Theater 3000: The RiffTrax Experiments \u2014 The Mummy Theme Park",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:39:55.321021"
+      "timestamp": "2026-12-07T21:08:42.125304"
     },
     {
       "movie_id": "1702511",
       "title": "The Class: Online",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:39:56.430133"
+      "timestamp": "2026-12-07T21:08:41.461519"
     },
     {
       "movie_id": "1805192",
       "title": "Mystery Science Theater 3000: The RiffTrax Experiments \u2014 Deathsport",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:39:58.533791"
+      "timestamp": "2026-12-07T21:08:43.380841"
     },
     {
       "movie_id": "1337305",
       "title": "Just One Before I Die",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:39:59.411469"
+      "timestamp": "2026-12-07T21:08:44.352670"
     },
     {
       "movie_id": "1800375",
       "title": "I Spent 312 Hours 100%ing PvZ's Most INSANE Mod.",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:01.288897"
+      "timestamp": "2026-12-07T21:08:46.036758"
     },
     {
       "movie_id": "1796121",
       "title": "A Night at Crystal Lake",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:01.297595"
+      "timestamp": "2026-12-07T21:08:46.973147"
     },
     {
       "movie_id": "tv_335325",
       "title": "14 Days",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:07.034172"
+      "timestamp": "2026-12-07T21:08:52.131282"
     },
     {
       "movie_id": "tv_337010",
       "title": "This Is Our Story | Voices From Iran's January Protests",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:07.289230"
+      "timestamp": "2026-12-07T21:08:53.823649"
     },
     {
       "movie_id": "1780453",
       "title": "Asking the CEO of YouTube a question",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:08.510670"
+      "timestamp": "2026-12-07T21:08:52.076809"
     },
     {
       "movie_id": "1780352",
       "title": "The CEO of YouTube finally said yes.",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:07.125930"
+      "timestamp": "2026-12-07T21:08:52.164476"
     },
     {
       "movie_id": "tv_331412",
       "title": "DON'T SAY NO YET",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:08.657335"
+      "timestamp": "2026-12-07T21:08:53.273728"
     },
     {
       "movie_id": "tv_334801",
       "title": "Sleep Therapist",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:09.349919"
+      "timestamp": "2026-12-07T21:08:54.133775"
     },
     {
       "movie_id": "tv_335387",
       "title": "The doll",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:10.731343"
+      "timestamp": "2026-12-07T21:08:54.243352"
     },
     {
       "movie_id": "tv_328570",
       "title": "Love Penalty",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:11.438669"
+      "timestamp": "2026-12-07T21:08:54.729154"
     },
     {
       "movie_id": "1771353",
       "title": "Marvel's Wolverine",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:10.616611"
+      "timestamp": "2026-12-07T21:08:56.231388"
     },
     {
       "movie_id": "1772037",
       "title": "Marvel's Wolverine (Cinematic Movie)",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:10.506137"
+      "timestamp": "2026-12-07T21:08:55.610613"
     },
     {
       "movie_id": "tv_334618",
       "title": "My Captor Was My Beloved",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:10.845637"
+      "timestamp": "2026-12-07T21:08:55.294128"
     },
     {
       "movie_id": "tv_332605",
       "title": "Just Friend",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:11.592509"
+      "timestamp": "2026-12-07T21:08:56.279694"
     },
     {
       "movie_id": "tv_324048",
       "title": "Stronger Together",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:12.534942"
+      "timestamp": "2026-12-07T21:08:57.253072"
     },
     {
       "movie_id": "tv_333871",
       "title": "Heartbound: Turkish Black Sea",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:13.316158"
+      "timestamp": "2026-12-07T21:08:58.604219"
     },
     {
       "movie_id": "tv_328003",
       "title": "\u5728\u5730\u7403\u4e0e\u5bbf\u654c\u4e92\u64a9\u7684\u65e5\u5b50",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:19.019592"
+      "timestamp": "2026-12-07T21:09:02.951294"
     },
     {
       "movie_id": "1739587",
       "title": "The Sick Mind of EDP445",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:18.194250"
+      "timestamp": "2026-12-07T21:09:03.165881"
     },
     {
       "movie_id": "1747035",
       "title": "The Sick Mind of EDP445",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:18.415472"
+      "timestamp": "2026-12-07T21:09:04.023834"
     },
     {
       "movie_id": "tv_331300",
       "title": "Race to the Middle",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:18.475145"
+      "timestamp": "2026-12-07T21:09:03.418664"
     },
     {
       "movie_id": "tv_327129",
       "title": "\u30d0\u30ec\u305f\u3089\u7d42\u308f\u308a",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:19.345722"
+      "timestamp": "2026-12-07T21:09:04.026969"
     },
     {
       "movie_id": "tv_329630",
       "title": "Summer Fever",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:19.448204"
+      "timestamp": "2026-12-07T21:09:04.221970"
     },
     {
       "movie_id": "1741622",
       "title": "The Walten Files 5 - Faces of Grief",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:20.374997"
+      "timestamp": "2026-12-07T21:09:04.712738"
     },
     {
       "movie_id": "tv_328040",
       "title": "Backrooms: INCEPTION",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:22.451238"
+      "timestamp": "2026-12-07T21:09:07.117694"
     },
     {
       "movie_id": "1733286",
       "title": "Fractured 3",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:23.224836"
+      "timestamp": "2026-12-07T21:09:07.344046"
     },
     {
       "movie_id": "tv_321046",
       "title": "The Last Secret",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:23.149106"
+      "timestamp": "2026-12-07T21:09:07.630140"
     },
     {
       "movie_id": "tv_326833",
       "title": "\uccab\uc0ac\ub791\ub2c8",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:24.208171"
+      "timestamp": "2026-12-07T21:09:09.331771"
     },
     {
       "movie_id": "1726026",
       "title": "The Guy Who Didn't Like Musicals (2025 Remount)",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:25.717598"
+      "timestamp": "2026-12-07T21:09:12.077402"
     },
     {
       "movie_id": "tv_326967",
       "title": "\u062a\u062d\u062a \u0627\u0644\u0633\u0646",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:26.961055"
+      "timestamp": "2026-12-07T21:09:11.390190"
     },
     {
       "movie_id": "tv_325646",
       "title": "The partners",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:30.591467"
+      "timestamp": "2026-12-07T21:09:15.206081"
     },
     {
       "movie_id": "1707796",
       "title": "XBOX Games Showcase 2026",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:32.342884"
+      "timestamp": "2026-12-07T21:09:19.529188"
     },
     {
       "movie_id": "tv_326477",
       "title": "Roklue: Music",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:33.721961"
+      "timestamp": "2026-12-07T21:09:18.284548"
     },
     {
       "movie_id": "tv_323528",
       "title": "Backdoor",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:34.265569"
+      "timestamp": "2026-12-07T21:09:19.793705"
     },
     {
       "movie_id": "1702271",
       "title": "Rogue One: The Andor Cut",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:36.003486"
+      "timestamp": "2026-12-07T21:09:19.831900"
     },
     {
       "movie_id": "tv_322975",
       "title": "\u4eb2\u7231\u7684\uff0c\u5c0f\u718a\u5148\u751f",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:36.528188"
+      "timestamp": "2026-12-07T21:09:22.263074"
     },
     {
       "movie_id": "1695088",
       "title": "Good Omens: The Finale",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:38.128813"
+      "timestamp": "2026-12-07T21:09:22.305222"
     },
     {
       "movie_id": "1726013",
       "title": "The Guy Who Didn't Like Musicals: Reprised!",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:38.233274"
+      "timestamp": "2026-12-07T21:09:24.271886"
     },
     {
       "movie_id": "1690338",
       "title": "Mixtape",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:39.520214"
+      "timestamp": "2026-12-07T21:09:24.460885"
     },
     {
       "movie_id": "1688925",
       "title": "Gary",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:40.494983"
+      "timestamp": "2026-12-07T21:09:24.965120"
     },
     {
       "movie_id": "1687037",
       "title": "Star Wars: Maul - Shadow Lord",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:40.290912"
+      "timestamp": "2026-12-07T21:09:26.069283"
     },
     {
       "movie_id": "tv_322340",
       "title": "\u4e00\u5c71\u80fd\u5bb9\u4e8c\u864e",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:40.471645"
+      "timestamp": "2026-12-07T21:09:25.839056"
     },
     {
       "movie_id": "tv_308760",
       "title": "Private Galaxy",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:41.324595"
+      "timestamp": "2026-12-07T21:09:27.022130"
     },
     {
       "movie_id": "tv_321616",
       "title": "Twin Tangle",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:41.710895"
+      "timestamp": "2026-12-07T21:09:26.158218"
     },
     {
       "movie_id": "tv_321151",
       "title": "F4C3S 3FF3CT",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:43.545067"
+      "timestamp": "2026-12-07T21:09:28.026536"
     },
     {
       "movie_id": "tv_319986",
       "title": "The Flesh Yoke",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:44.399045"
+      "timestamp": "2026-12-07T21:09:28.439553"
     },
     {
       "movie_id": "tv_317511",
       "title": "Chernobyl \u2013 The Untold Story",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:44.564081"
+      "timestamp": "2026-12-07T21:09:29.138234"
     },
     {
       "movie_id": "tv_320008",
       "title": "Icons Unearthed: Transformers",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:46.254431"
+      "timestamp": "2026-12-07T21:09:30.635034"
     },
     {
       "movie_id": "tv_315717",
       "title": "\uc0ac\ub0e5\uac1c\ub4e4 2",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:46.237585"
+      "timestamp": "2026-12-07T21:09:31.486864"
     },
     {
       "movie_id": "tv_316490",
       "title": "Winter Fever",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:47.661580"
+      "timestamp": "2026-12-07T21:09:30.471889"
     },
     {
       "movie_id": "tv_317924",
       "title": "\u592a\u9633\u4e4b\u5b50",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:47.063973"
+      "timestamp": "2026-12-07T21:09:32.685998"
     },
     {
       "movie_id": "tv_318626",
       "title": "Raw love",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:46.765880"
+      "timestamp": "2026-12-07T21:09:32.998111"
     },
     {
       "movie_id": "tv_240355",
       "title": "Flavor of Us",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:47.554883"
+      "timestamp": "2026-12-07T21:09:31.165949"
     },
     {
       "movie_id": "tv_318868",
       "title": "Your Loser Husband Is a Big Shot",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:48.929946"
+      "timestamp": "2026-12-07T21:09:31.188990"
     },
     {
       "movie_id": "tv_318002",
       "title": "Tip 2 Tip",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:47.216589"
+      "timestamp": "2026-12-07T21:09:31.199399"
     },
     {
       "movie_id": "tv_317013",
       "title": "\u90a3\u5e74\u51ac\u81f3",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:48.319783"
+      "timestamp": "2026-12-07T21:09:32.027310"
     },
     {
       "movie_id": "tv_318624",
       "title": "The end of summer",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:50.899138"
+      "timestamp": "2026-12-07T21:09:34.055390"
     },
     {
       "movie_id": "tv_318589",
       "title": "\ub9c8\uce68\ub0b4, \ubd04",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:50.282740"
+      "timestamp": "2026-12-07T21:09:35.014470"
     },
     {
       "movie_id": "tv_315464",
       "title": "Why Even Try",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:50.305776"
+      "timestamp": "2026-12-07T21:09:35.232689"
     },
     {
       "movie_id": "tv_315170",
       "title": "Please, Stop!",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:54.015839"
+      "timestamp": "2026-12-07T21:09:36.671043"
     },
     {
       "movie_id": "tv_314976",
       "title": "Unfollow",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:54.306258"
+      "timestamp": "2026-12-07T21:09:37.392539"
     },
     {
       "movie_id": "tv_315626",
       "title": "\u70ba\u4f60\u9418\u60c5",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:55.967443"
+      "timestamp": "2026-12-07T21:09:39.504270"
     },
     {
       "movie_id": "tv_52543",
       "title": "Once Upon a Time",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:58.656595"
+      "timestamp": "2026-12-07T21:09:42.887367"
     },
     {
       "movie_id": "tv_314853",
       "title": "Australia v India Women's Multi Format-Trophy 2026 Series (T20's, ODI's & Test)",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:40:59.414186"
+      "timestamp": "2026-12-07T21:09:42.398224"
     },
     {
       "movie_id": "tv_302681",
       "title": "A Good Yesterday",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:41:01.269595"
+      "timestamp": "2026-12-07T21:09:44.167916"
     },
     {
       "movie_id": "tv_310602",
       "title": "MuTeluv: Love Me if You Swear",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:41:01.557217"
+      "timestamp": "2026-12-07T21:09:44.398202"
     },
     {
       "movie_id": "tv_313151",
       "title": "Beloved Frangipani",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:41:03.543034"
+      "timestamp": "2026-12-07T21:09:47.584634"
     },
     {
       "movie_id": "tv_313378",
       "title": "K\u00dcR\u0130L\u0130",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:41:04.479273"
+      "timestamp": "2026-12-07T21:09:46.412890"
     },
     {
       "movie_id": "tv_311462",
       "title": "A Road Map to Happiness",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:41:07.180371"
+      "timestamp": "2026-12-07T21:09:50.347123"
     },
     {
       "movie_id": "tv_312724",
       "title": "Thee and Thee",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:41:07.235160"
+      "timestamp": "2026-12-07T21:09:51.568536"
     },
     {
       "movie_id": "manual_the_man_with_the_hat",
       "title": "The Man With the Hat",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:41:08.411504"
+      "timestamp": "2026-12-07T21:09:51.317537"
     },
     {
       "movie_id": "tv_310597",
       "title": "MuTeluv: Love Lock",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:41:10.422966"
+      "timestamp": "2026-12-07T21:09:52.534855"
     },
     {
       "movie_id": "tv_313154",
       "title": "Heart\u2019s Secret Code",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:41:10.558302"
+      "timestamp": "2026-12-07T21:09:53.205173"
     },
     {
       "movie_id": "tv_310278",
       "title": "O Auto da Compadecida 2",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:41:11.534130"
+      "timestamp": "2026-12-07T21:09:54.353246"
     },
     {
       "movie_id": "1574158",
       "title": "The Drawer",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:41:12.732826"
+      "timestamp": "2026-12-07T21:09:54.550925"
     },
     {
       "movie_id": "1574671",
       "title": "To The Finish Line",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:41:12.506543"
+      "timestamp": "2026-12-07T21:09:55.449549"
     },
     {
       "movie_id": "1571160",
       "title": "Big Leather: Lemon Lanes",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:41:12.553910"
+      "timestamp": "2026-12-07T21:09:55.676869"
     },
     {
       "movie_id": "1564431",
       "title": "Burton's Dream",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:41:13.490408"
+      "timestamp": "2026-12-07T21:09:57.422762"
     },
     {
       "movie_id": "1564102",
       "title": "ColorBlind",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:41:12.720173"
+      "timestamp": "2026-12-07T21:09:55.256192"
     },
     {
       "movie_id": "1573072",
       "title": "The Best of BandLab",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:41:14.062862"
+      "timestamp": "2026-12-07T21:09:55.283169"
     },
     {
       "movie_id": "1574417",
       "title": "FREAKBOB",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:41:14.432941"
+      "timestamp": "2026-12-07T21:09:55.314937"
     },
     {
       "movie_id": "1574043",
       "title": "Where The Fog Breathes",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:41:14.304544"
+      "timestamp": "2026-12-07T21:09:55.329826"
     },
     {
       "movie_id": "1573506",
       "title": "Harmony Can Happen",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:41:13.140084"
+      "timestamp": "2026-12-07T21:09:55.362540"
     },
     {
       "movie_id": "1572586",
       "title": "A Serpent's Tale",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:41:13.247647"
+      "timestamp": "2026-12-07T21:09:55.687391"
     },
     {
       "movie_id": "1571600",
       "title": "Skull Forever",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:41:13.294512"
+      "timestamp": "2026-12-07T21:09:56.166162"
     },
     {
       "movie_id": "1570556",
       "title": "Soaked In Tears",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:41:13.384024"
+      "timestamp": "2026-12-07T21:09:56.392220"
     },
     {
       "movie_id": "1570256",
       "title": "Ghoulish",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:41:13.410899"
+      "timestamp": "2026-12-07T21:09:55.522718"
     },
     {
       "movie_id": "1564470",
       "title": "The Girl of Dull Entrapment",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:41:13.431530"
+      "timestamp": "2026-12-07T21:09:55.601735"
     },
     {
       "movie_id": "1554012",
       "title": "Street Beast",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:41:13.488445"
+      "timestamp": "2026-12-07T21:09:56.840688"
     },
     {
       "movie_id": "1544586",
       "title": "The Mysterious Disappearance Of A Duck",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:41:13.525052"
+      "timestamp": "2026-12-07T21:09:57.976403"
     },
     {
       "movie_id": "1478589",
       "title": "Step 10",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:41:13.593674"
+      "timestamp": "2026-12-07T21:09:56.218131"
     },
     {
       "movie_id": "1573175",
       "title": "Hocus Pocus: Witches on a Rampage",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:41:14.128531"
+      "timestamp": "2026-12-07T21:09:58.190900"
     },
     {
       "movie_id": "1570127",
       "title": "All the Time in the World",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:41:14.507695"
+      "timestamp": "2026-12-07T21:09:56.244810"
     },
     {
       "movie_id": "1575228",
       "title": "Apple Music Live: Gracie Abrams",
       "error_type": "http_error",
       "status_code": 404,
-      "timestamp": "2026-12-06T16:41:14.396839"
+      "timestamp": "2026-12-07T21:09:56.314018"
     }
   ],
   "total_api_errors": 975
