@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-08T20:26:24.136387",
-  "duration_seconds": 2624.59454,
+  "timestamp": "2026-12-09T23:27:52.861620",
+  "duration_seconds": 2709.628356,
   "overall_success": true,
   "failure_count": 0,
   "warning_count": 0,
@@ -8,72 +8,72 @@
     {
       "name": "Intake new premieres from TMDB",
       "success": true,
-      "duration_seconds": 7.219908,
+      "duration_seconds": 9.610006,
       "error": null,
-      "output_preview": "\ud83d\udd0d Running intake for new premieres...\n\ud83d\udcca Intake metrics saved to metrics/intake_run.json: 2026-12-06 to 2026-12-08 (incremental mode, 13 intaked)\n\u2705 Movie intake complete: 13 new movies added\n\n\ud83d\udd0d Running intake for new miniseries...\n\n============================================================\nMINISERIES INTAKE - Discovering new limited series\n============================================================\n\ud83d\udcc5 Checking miniseries from 2026-11-08 to 2026-12-08\n   \ud83d\udccb Our Little Secret (6 eps)\n   \ud83d\udccb Hook You"
+      "output_preview": "\ud83d\udd0d Running intake for new premieres...\n\ud83d\udcca Intake metrics saved to metrics/intake_run.json: 2026-12-07 to 2026-12-09 (incremental mode, 17 intaked)\n\u2705 Movie intake complete: 17 new movies added\n\n\ud83d\udd0d Running intake for new miniseries...\n\n============================================================\nMINISERIES INTAKE - Discovering new limited series\n============================================================\n\ud83d\udcc5 Checking miniseries from 2026-11-09 to 2026-12-09\n   \ud83d\udccb Dokument inifr\u00e5n: Vittnet (3 eps)\n   \ud83d\udccb "
     },
     {
       "name": "Research reissue candidates (Pass D)",
       "success": true,
-      "duration_seconds": 0.113599,
+      "duration_seconds": 1.8947,
       "error": null,
-      "output_preview": "Reissue research: nothing to do (all pending candidates already researched).\n"
+      "output_preview": "Reissue research: 1 candidate(s) to look up...\n  [1/1] Coraline (2009) -> maybe  \nReissue research complete: 1 researched.\n"
     },
     {
       "name": "Scan Eventive for virtual screenings",
       "success": true,
-      "duration_seconds": 440.368999,
+      "duration_seconds": 467.269182,
       "error": null,
-      "output_preview": "\n\ud83c\udfac Scanning Eventive for virtual screenings...\nFetching Eventive festival directory...\n  Found 179 festival slugs\nScanning 179 festivals for catalogs...\n  Progress: 75/179 slugs | 28 scanned | 930 films indexed\n  Progress: 100/179 slugs | 53 scanned | 1312 films indexed\n  Progress: 125/179 slugs | 78 scanned | 1630 films indexed\n  Progress: 150/179 slugs | 103 scanned | 1938 films indexed\n  Progress: 175/179 slugs | 128 scanned | 2250 films indexed\n  Done: 132 festivals, 127 with films, 47 faile"
+      "output_preview": "\n\ud83c\udfac Scanning Eventive for virtual screenings...\nFetching Eventive festival directory...\n  Found 180 festival slugs\nScanning 180 festivals for catalogs...\n  Progress: 75/180 slugs | 28 scanned | 972 films indexed\n  Progress: 100/180 slugs | 53 scanned | 1356 films indexed\n  Progress: 125/180 slugs | 78 scanned | 1665 films indexed\n  Progress: 150/180 slugs | 103 scanned | 2028 films indexed\n  Progress: 175/180 slugs | 128 scanned | 2314 films indexed\n  Done: 133 festivals, 128 with films, 47 faile"
     },
     {
       "name": "Discover provider availability for tracking movies",
       "success": true,
-      "duration_seconds": 1266.725724,
+      "duration_seconds": 1342.997508,
       "error": null,
-      "output_preview": "\n\ud83d\udd0d Discovering provider availability for tracking movies...\nDB loaded: 24406 total movies\n\ud83d\udd0d Raw tracking filter: 18895 movies\n\ud83d\udd0d Assigned tracking_movies list: 18895\n\ud83d\udd0d Found 18895 movies in tracking status\n  Priority queue (last 180 days): 873 movies\n  Older movies: 18022 movies\n  Note: Both priority and older titles will be processed in the same run\n\n\ud83c\udfac Checking 18895 movies for digital availability...\n\n  \u26a1 Prefetching discovery data for 18895 movies (8 workers)...\n  \u26a1 Prefetch: 1000/18895 movies"
+      "output_preview": "\n\ud83d\udd0d Discovering provider availability for tracking movies...\nDB loaded: 24426 total movies\n\ud83d\udd0d Raw tracking filter: 18904 movies\n\ud83d\udd0d Assigned tracking_movies list: 18904\n\ud83d\udd0d Found 18904 movies in tracking status\n  Priority queue (last 180 days): 865 movies\n  Older movies: 18039 movies\n  Note: Both priority and older titles will be processed in the same run\n\n\ud83c\udfac Checking 18904 movies for digital availability...\n\n  \u26a1 Prefetching discovery data for 18904 movies (8 workers)...\n  \u26a1 Prefetch: 1000/18904 movies"
     },
     {
       "name": "Enrich newly available movies with metadata",
       "success": true,
-      "duration_seconds": 553.400044,
+      "duration_seconds": 550.871534,
       "error": null,
       "output_preview": "\n\ud83c\udfa8 Running enrichment for newly available movies...\n\ud83c\udfa8 Starting enrichment phase...\n\n  \ud83d\udd0d Pre-order link finder: 7 movies within 14d window\n[PlaywrightManager] Initializing shared Playwright instance...\n[PlaywrightManager] No event loop detected - safe to proceed\n[PlaywrightManager] Playwright instance created\n[PlaywrightManager] Launching chromium browser (headless=True)...\n[PlaywrightManager] Browser launched\n      \u00b7 Path of Titans 4 - DUCK DYNASTY: Amazon not found\n      \u00b7 Path of Titans 4 - DU"
     },
     {
       "name": "Stamp hosted trailer URLs into data.json",
       "success": true,
-      "duration_seconds": 1.576653,
+      "duration_seconds": 1.35335,
       "error": null,
-      "output_preview": "=== Trailer Pipeline: stamp ===\n\nConnecting to B2...\nFound 2673 trailers and 501 subtitle files in B2 bucket\n\nStamp results:\n  Stamped:          0\n  Already had URL:  1118\n  Stale cleaned:    0\n  Not in B2:        89\n"
+      "output_preview": "=== Trailer Pipeline: stamp ===\n\nConnecting to B2...\nFound 2681 trailers and 502 subtitle files in B2 bucket\n\nStamp results:\n  Stamped:          0\n  Already had URL:  1114\n  Stale cleaned:    0\n  Not in B2:        90\n"
     },
     {
       "name": "Refresh watch links and Wikipedia for all wall movies",
       "success": true,
-      "duration_seconds": 334.64428,
+      "duration_seconds": 315.798288,
       "error": null,
-      "output_preview": "\n\ud83d\udd04 Running daily gap fill for all wall movies...\n  \ud83d\udcca Processing 407 of 1207 wall movies (last 30 days)\n  + Fool Night \u2014 new services added\n  \ud83c\udfac Clayface \u2014 Director Wikipedia added (James Watkins)\n  \ud83c\udfac Klara and the Sun \u2014 Director Wikipedia added (Taika Waititi)\n  \ud83c\udfac Wildwood \u2014 Director Wikipedia added (Travis Knight)\n  + Mending Hearts for Christmas \u2014 new services added\n  + Sink \u2014 new services added\n  + The One \u2014 new services added\n  + Big Girls Don't Cry \u2014 new services added\n  + Chasing Home \u2014 new"
+      "output_preview": "\n\ud83d\udd04 Running daily gap fill for all wall movies...\n  \ud83d\udcca Processing 409 of 1204 wall movies (last 30 days)\n  \ud83c\udfac Coraline \u2014 Director Wikipedia added (Henry Selick)\n  \ud83c\udfac Mookuthi Amman 2 \u2014 Director Wikipedia added (Sundar C)\n  \ud83c\udfac Napoleon \u2014 Director Wikipedia added (Abel Gance)\n  + Where the Waves Took Her \u2014 new services added\n  + Chasing Home \u2014 new services added\n      JW_DIAG empty-result 'Path of Titans 4 - DUCK DYNASTY' \u2014 HTTP 200, 0 edges, body[:200]='{\"data\":{\"popularTitles\":{\"edges\":[]}}}'\n  + Lon"
     },
     {
       "name": "Retry trailer discovery for movies missing trailers",
       "success": true,
-      "duration_seconds": 0.88501,
+      "duration_seconds": 0.361356,
       "error": null,
-      "output_preview": "\n\ud83c\udfac Re-enriching movies with missing trailers...\n\ud83c\udfac Found 1 movies missing trailers:\n  \u2022 A Toymaker's Christmas Romance\n  \u2713 Cache hit: A Toymaker's Christmas Romance (2026)\n  \u25cb A Toymaker's Christmas Romance \u2014 no trailer found (attempt 1/5)\n\u2705 Trailer gap fill: 0/1 movies got trailers\n\u2705 Trailer re-enrichment complete: 0 movies updated\n\ud83d\udccb Phase complete\n"
+      "output_preview": "\n\ud83c\udfac Re-enriching movies with missing trailers...\n\u2705 No trailer gaps eligible for retry\n\u2705 Trailer re-enrichment complete: 0 movies updated\n\ud83d\udccb Phase complete\n"
     },
     {
       "name": "Check virtual screening link expirations",
       "success": true,
-      "duration_seconds": 18.521958,
+      "duration_seconds": 18.54341,
       "error": null,
       "output_preview": "\n\ud83c\udfaa Checking virtual screening links...\n  Checking 211 virtual screening movies...\n  \ud83d\udcbe Updated data.json\n  \ud83d\udcca Results: 43 active, 0 expired\n\u2705 Virtual screening check complete\n\ud83d\udccb Phase complete\n"
     },
     {
       "name": "Archive movies older than 90 days",
       "success": true,
-      "duration_seconds": 0.857805,
+      "duration_seconds": 0.714307,
       "error": null,
-      "output_preview": "\n\ud83d\udce6 Archiving movies older than 90 days...\n\ud83d\udce6 Archived 13 movies (>90 days old) \u2192 data_archive.json\n   data.json: 1194 movies | archive: 2336 total\n\u2705 Archive complete\n\ud83d\udccb Phase complete\n"
+      "output_preview": "\n\ud83d\udce6 Archiving movies older than 90 days...\n\ud83d\udce6 Archived 4 movies (>90 days old) \u2192 data_archive.json\n   data.json: 1200 movies | archive: 2340 total\n\u2705 Archive complete\n\ud83d\udccb Phase complete\n"
     }
   ],
   "health_issues": [],
@@ -84,42 +84,29 @@
   "failures": [],
   "warnings": [],
   "data_quality": {
-    "total": 24406,
-    "tracking": 18884,
-    "available": 5130,
-    "data_movies": 1194,
-    "movies_with_links": 1176,
-    "movies_with_rt": 884,
-    "movies_with_wikipedia": 518,
-    "movies_with_trailers": 1138
+    "total": 24426,
+    "tracking": 18894,
+    "available": 5140,
+    "data_movies": 1200,
+    "movies_with_links": 1182,
+    "movies_with_rt": 890,
+    "movies_with_wikipedia": 521,
+    "movies_with_trailers": 1145
   },
   "enrichment_metrics": {
-    "timestamp": "2026-12-08T20:20:26.694098",
-    "movies_requested": 19,
+    "timestamp": "2026-12-09T23:22:15.154096",
+    "movies_requested": 18,
     "movies_enriched": 10,
-    "movies_deferred": 9,
+    "movies_deferred": 8,
     "deferred_details": [
-      {
-        "title": "Fool Night",
-        "reason": "under_60min",
-        "digital_date": "2026-11-26",
-        "discovered_at": "2026-12-08T20:10:51.803374",
-        "discovery_source": "provider_availability_check",
-        "revert_count": 0,
-        "first_reverted_at": "",
-        "tmdb_platforms": [
-          "Netflix",
-          "Netflix Standard with Ads"
-        ]
-      },
       {
         "title": "The River",
         "reason": "jw_revert:justwatch_no_match",
         "digital_date": "2026-11-17",
-        "discovered_at": "2026-12-08T20:10:52.146841",
+        "discovered_at": "2026-12-09T23:12:31.592227",
         "discovery_source": "tmdb_type4",
-        "revert_count": 25,
-        "first_reverted_at": "2026-12-08",
+        "revert_count": 26,
+        "first_reverted_at": "2026-12-09",
         "tmdb_platforms": [
           "Eventive"
         ]
@@ -128,10 +115,10 @@
         "title": "Fleas",
         "reason": "jw_revert:justwatch_no_match",
         "digital_date": "2026-11-10",
-        "discovered_at": "2026-12-08T20:10:52.597425",
+        "discovered_at": "2026-12-09T23:12:32.134510",
         "discovery_source": "provider_availability_check",
-        "revert_count": 31,
-        "first_reverted_at": "2026-12-08",
+        "revert_count": 32,
+        "first_reverted_at": "2026-12-09",
         "tmdb_platforms": [
           "Eventive"
         ]
@@ -140,10 +127,10 @@
         "title": "Honorable",
         "reason": "jw_revert:justwatch_no_match",
         "digital_date": "2026-10-28",
-        "discovered_at": "2026-12-08T20:10:52.930812",
+        "discovered_at": "2026-12-09T23:12:32.504557",
         "discovery_source": "provider_availability_check",
-        "revert_count": 41,
-        "first_reverted_at": "2026-12-08",
+        "revert_count": 42,
+        "first_reverted_at": "2026-12-09",
         "tmdb_platforms": [
           "Eventive"
         ]
@@ -152,10 +139,10 @@
         "title": "We Are Not Invisible: Doulas and the Work of Survival",
         "reason": "jw_revert:justwatch_no_match",
         "digital_date": "2026-10-11",
-        "discovered_at": "2026-12-08T20:10:53.412640",
+        "discovered_at": "2026-12-09T23:12:33.200399",
         "discovery_source": "provider_availability_check",
-        "revert_count": 57,
-        "first_reverted_at": "2026-12-08",
+        "revert_count": 58,
+        "first_reverted_at": "2026-12-09",
         "tmdb_platforms": [
           "Eventive"
         ]
@@ -164,10 +151,10 @@
         "title": "PHINDA",
         "reason": "jw_revert:justwatch_no_match",
         "digital_date": "2026-10-11",
-        "discovered_at": "2026-12-08T20:10:53.755125",
+        "discovered_at": "2026-12-09T23:12:33.553035",
         "discovery_source": "provider_availability_check",
-        "revert_count": 57,
-        "first_reverted_at": "2026-12-08",
+        "revert_count": 58,
+        "first_reverted_at": "2026-12-09",
         "tmdb_platforms": [
           "Eventive"
         ]
@@ -176,10 +163,10 @@
         "title": "Fork in the Road",
         "reason": "jw_revert:justwatch_no_match",
         "digital_date": "2026-10-10",
-        "discovered_at": "2026-12-08T20:10:54.097850",
+        "discovered_at": "2026-12-09T23:12:34.005960",
         "discovery_source": "provider_availability_check",
-        "revert_count": 58,
-        "first_reverted_at": "2026-12-08",
+        "revert_count": 59,
+        "first_reverted_at": "2026-12-09",
         "tmdb_platforms": [
           "Eventive"
         ]
@@ -188,10 +175,10 @@
         "title": "The Protectors",
         "reason": "jw_revert:justwatch_no_match",
         "digital_date": "2026-10-10",
-        "discovered_at": "2026-12-08T20:10:54.559709",
+        "discovered_at": "2026-12-09T23:12:34.484900",
         "discovery_source": "provider_availability_check",
-        "revert_count": 58,
-        "first_reverted_at": "2026-12-08",
+        "revert_count": 59,
+        "first_reverted_at": "2026-12-09",
         "tmdb_platforms": [
           "Eventive"
         ]
@@ -200,16 +187,16 @@
         "title": "Big Break",
         "reason": "jw_revert:justwatch_no_match",
         "digital_date": "2026-06-18",
-        "discovered_at": "2026-12-08T20:10:55.104376",
+        "discovered_at": "2026-12-09T23:12:35.204480",
         "discovery_source": "tmdb_type4",
-        "revert_count": 76,
-        "first_reverted_at": "2026-12-08",
+        "revert_count": 77,
+        "first_reverted_at": "2026-12-09",
         "tmdb_platforms": [
           "Eventive"
         ]
       }
     ],
-    "enrichment_duration_seconds": 551.89,
+    "enrichment_duration_seconds": 549.33,
     "error_details": [],
     "total_errors": 0
   }

@@ -21606,11 +21606,14 @@
       "title": "Ballad of an Immigrant with Memory",
       "status": "tracking",
       "first_seen": "2025-10-26",
-      "digital_date": null,
+      "digital_date": "2026-04-29",
       "providers": {},
       "discovery_pass": "B",
       "has_providers": false,
-      "year": 2025
+      "year": 2025,
+      "_jw_revert_count": 1,
+      "_jw_revert_reason": "justwatch_no_match",
+      "_jw_reverted_at": "2026-12-09"
     },
     "1514051": {
       "title": "Gentle Barbarians",
@@ -74740,12 +74743,12 @@
       "_discovery_source": "provider_availability_check",
       "enriched": false,
       "enrichment_date": null,
-      "_transitioned_at": "2026-12-08",
-      "_jw_revert_count": 31,
+      "_transitioned_at": "2026-12-09",
+      "_jw_revert_count": 32,
       "_jw_legacy_last_check": "2026-11-18",
       "_jw_last_checked": "2026-11-20",
       "_jw_revert_reason": "justwatch_no_match",
-      "_jw_reverted_at": "2026-12-08"
+      "_jw_reverted_at": "2026-12-09"
     },
     "1388037": {
       "title": "Assalto à Brasileira",
@@ -103454,14 +103457,32 @@
     },
     "1475693": {
       "title": "Hello! My Name is Blotto: The Movie",
-      "status": "tracking",
+      "status": "available",
       "first_seen": "2026-01-04",
-      "digital_date": null,
-      "providers": {},
+      "digital_date": "2026-12-09",
+      "providers": {
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Google Play Movies",
+          "YouTube"
+        ],
+        "buy": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Google Play Movies",
+          "YouTube"
+        ],
+        "streaming": []
+      },
       "intake_pass": "backfill",
-      "has_providers": false,
+      "has_providers": true,
       "year": 2025,
-      "premiere_date": "2025-05-02"
+      "premiere_date": "2025-05-02",
+      "_discovery_source": "provider_availability_check",
+      "enriched": true,
+      "enrichment_date": "2026-12-09",
+      "_transitioned_at": "2026-12-09"
     },
     "1475485": {
       "title": "Debunking HDR",
@@ -120981,17 +121002,23 @@
       "providers": {
         "rent": [],
         "buy": [],
-        "streaming": []
+        "streaming": [
+          "fuboTV"
+        ]
       },
       "intake_pass": "C",
       "festival": "Venice",
-      "has_providers": false,
+      "has_providers": true,
       "_discovery_source": "provider_availability_check",
       "enriched": true,
       "enrichment_date": "2026-08-13",
       "_transitioned_at": "2026-08-13",
       "_screening_returned_at": "2026-11-19",
-      "_screening_ended": "2026-09-14"
+      "_screening_ended": "2026-09-14",
+      "digital_date": "2026-12-09",
+      "_jw_revert_count": 1,
+      "_jw_revert_reason": "justwatch_no_valid_offers",
+      "_jw_reverted_at": "2026-12-09"
     },
     "1452217": {
       "title": "Alan - Il racconto di un ignorante",
@@ -123827,13 +123854,35 @@
     "1416893": {
       "title": "What Marielle Knows",
       "year": 2025,
-      "status": "tracking",
+      "status": "available",
       "first_seen": "2026-01-06",
-      "digital_date": null,
-      "providers": {},
+      "digital_date": "2026-12-09",
+      "providers": {
+        "rent": [
+          "Amazon Video",
+          "Google Play Movies",
+          "YouTube",
+          "Fandango At Home"
+        ],
+        "buy": [
+          "Amazon Video",
+          "Google Play Movies",
+          "YouTube",
+          "Fandango At Home"
+        ],
+        "streaming": [
+          "Philo",
+          "Fandor",
+          "Fandor Amazon Channel"
+        ]
+      },
       "intake_pass": "C",
       "festival": "Berlin/Berlinale",
-      "has_providers": false
+      "has_providers": true,
+      "_discovery_source": "provider_availability_check",
+      "enriched": true,
+      "enrichment_date": "2026-12-09",
+      "_transitioned_at": "2026-12-09"
     },
     "1414778": {
       "title": "Cobalt",
@@ -123914,7 +123963,8 @@
       "_discovery_source": "provider_availability_check",
       "_jw_revert_count": 4,
       "_jw_revert_reason": "justwatch_no_match",
-      "_jw_reverted_at": "2026-12-05"
+      "_jw_reverted_at": "2026-12-05",
+      "_skip_provider_discovery": true
     },
     "1351024": {
       "title": "The Sense of Violence",
@@ -132145,7 +132195,7 @@
       "festival": "NYFF",
       "has_providers": true,
       "_discovery_source": "provider_availability_check",
-      "_jw_revert_count": 3,
+      "_jw_revert_count": 4,
       "_jw_revert_reason": "justwatch_no_match",
       "_jw_reverted_at": "2026-12-06"
     },
@@ -152917,13 +152967,23 @@
     "42536": {
       "title": "Napoleon",
       "year": 1927,
-      "status": "tracking",
+      "status": "available",
       "first_seen": "2026-01-07",
-      "digital_date": null,
-      "providers": {},
+      "digital_date": "2026-12-09",
+      "providers": {
+        "rent": [],
+        "buy": [],
+        "streaming": [
+          "JustWatch TV Plus"
+        ]
+      },
       "intake_pass": "C",
       "festival": "Cannes",
-      "has_providers": false
+      "has_providers": true,
+      "_discovery_source": "provider_availability_check",
+      "enriched": true,
+      "enrichment_date": "2026-12-09",
+      "_transitioned_at": "2026-12-09"
     },
     "1280483": {
       "title": "Faye",
@@ -182464,15 +182524,18 @@
       "providers": {
         "rent": [],
         "buy": [],
-        "streaming": []
+        "streaming": [
+          "fuboTV"
+        ]
       },
       "intake_pass": "B",
-      "has_providers": false,
+      "has_providers": true,
       "_discovery_source": "provider_availability_check",
       "_jw_revert_count": 4,
       "_jw_revert_reason": "justwatch_no_valid_offers",
       "_jw_reverted_at": "2026-07-22",
-      "_jw_legacy_last_check": "2026-07-25"
+      "_jw_legacy_last_check": "2026-07-25",
+      "_skip_provider_discovery": true
     },
     "1575690": {
       "title": "Off We Go 2",
@@ -197067,7 +197130,7 @@
       "intake_pass": "B",
       "has_providers": true,
       "_discovery_source": "provider_availability_check",
-      "_jw_revert_count": 3,
+      "_jw_revert_count": 4,
       "_jw_revert_reason": "justwatch_no_valid_offers",
       "_jw_reverted_at": "2026-12-06"
     },
@@ -248226,13 +248289,23 @@
     "1675264": {
       "title": "Spin Wars",
       "year": 2026,
-      "status": "tracking",
+      "status": "available",
       "intake_date": "2026-06-13",
-      "digital_date": null,
-      "providers": {},
+      "digital_date": "2026-12-09",
+      "providers": {
+        "rent": [],
+        "buy": [
+          "Fandango At Home"
+        ],
+        "streaming": []
+      },
       "intake_pass": "C",
       "festival": "Tribeca",
-      "has_providers": false
+      "has_providers": true,
+      "_discovery_source": "provider_availability_check",
+      "enriched": true,
+      "enrichment_date": "2026-12-09",
+      "_transitioned_at": "2026-12-09"
     },
     "tv_312493": {
       "title": "Viral Hit",
@@ -249538,16 +249611,16 @@
         ]
       },
       "intake_pass": "A",
-      "_jw_revert_count": 76,
+      "_jw_revert_count": 77,
       "has_providers": true,
       "enriched": false,
       "enrichment_date": null,
       "_discovery_source": "tmdb_type4",
-      "_transitioned_at": "2026-12-08",
+      "_transitioned_at": "2026-12-09",
       "_jw_legacy_last_check": "2026-11-18",
       "_skip_provider_discovery": true,
       "_jw_revert_reason": "justwatch_no_match",
-      "_jw_reverted_at": "2026-12-08"
+      "_jw_reverted_at": "2026-12-09"
     },
     "1631572": {
       "title": "Meet Me in the Margins",
@@ -264424,12 +264497,12 @@
       "_discovery_source": "provider_availability_check",
       "enriched": false,
       "enrichment_date": null,
-      "_transitioned_at": "2026-12-08",
-      "_jw_revert_count": 41,
+      "_transitioned_at": "2026-12-09",
+      "_jw_revert_count": 42,
       "_jw_legacy_last_check": "2026-11-18",
       "_jw_last_checked": "2026-11-20",
       "_jw_revert_reason": "justwatch_no_match",
-      "_jw_reverted_at": "2026-12-08"
+      "_jw_reverted_at": "2026-12-09"
     },
     "1728407": {
       "title": "2026 &TEAM CONCERT TOUR 'BLAZE THE WAY' in JAPAN",
@@ -275522,12 +275595,32 @@
     "1711808": {
       "title": "Grin",
       "year": 2026,
-      "status": "tracking",
+      "status": "available",
       "intake_date": "2026-08-27",
-      "digital_date": null,
-      "providers": {},
+      "digital_date": "2026-12-09",
+      "providers": {
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Google Play Movies",
+          "YouTube",
+          "Fandango At Home"
+        ],
+        "buy": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Google Play Movies",
+          "YouTube",
+          "Fandango At Home"
+        ],
+        "streaming": []
+      },
       "intake_pass": "B",
-      "has_providers": false
+      "has_providers": true,
+      "_discovery_source": "provider_availability_check",
+      "enriched": true,
+      "enrichment_date": "2026-12-09",
+      "_transitioned_at": "2026-12-09"
     },
     "1700885": {
       "title": "Forever 16",
@@ -276984,11 +277077,11 @@
       "_discovery_source": "provider_availability_check",
       "enriched": false,
       "enrichment_date": null,
-      "_transitioned_at": "2026-12-08",
-      "_jw_revert_count": 58,
+      "_transitioned_at": "2026-12-09",
+      "_jw_revert_count": 59,
       "_jw_legacy_last_check": "2026-11-18",
       "_jw_revert_reason": "justwatch_no_match",
-      "_jw_reverted_at": "2026-12-08"
+      "_jw_reverted_at": "2026-12-09"
     },
     "1431448": {
       "title": "Ithaqua",
@@ -278890,7 +278983,7 @@
       "intake_pass": "C",
       "festival": "Venice",
       "has_providers": false,
-      "_jw_revert_count": 2,
+      "_jw_revert_count": 3,
       "_jw_revert_reason": "justwatch_no_valid_offers",
       "_jw_reverted_at": "2026-12-07"
     },
@@ -282310,12 +282403,14 @@
       "digital_date": "2026-11-10",
       "providers": {
         "rent": [],
-        "buy": [],
+        "buy": [
+          "Fandango At Home"
+        ],
         "streaming": []
       },
       "intake_pass": "C",
       "festival": "Toronto/TIFF",
-      "has_providers": false,
+      "has_providers": true,
       "_discovery_source": "provider_availability_check",
       "_is_preorder": true,
       "enriched": false,
@@ -282326,7 +282421,8 @@
       "_jw_revert_count": 4,
       "_jw_legacy_last_check": "2026-11-10",
       "_jw_last_refuted": "2026-11-20",
-      "_jw_last_checked": "2026-11-20"
+      "_jw_last_checked": "2026-11-20",
+      "_skip_provider_discovery": true
     },
     "1747726": {
       "title": "Low Lies the Land",
@@ -292530,11 +292626,11 @@
       "_discovery_source": "provider_availability_check",
       "enriched": false,
       "enrichment_date": null,
-      "_transitioned_at": "2026-12-08",
-      "_jw_revert_count": 57,
+      "_transitioned_at": "2026-12-09",
+      "_jw_revert_count": 58,
       "_jw_legacy_last_check": "2026-11-18",
       "_jw_revert_reason": "justwatch_no_match",
-      "_jw_reverted_at": "2026-12-08"
+      "_jw_reverted_at": "2026-12-09"
     },
     "1773821": {
       "title": "Street Angel",
@@ -292584,11 +292680,11 @@
       "_discovery_source": "provider_availability_check",
       "enriched": false,
       "enrichment_date": null,
-      "_transitioned_at": "2026-12-08",
-      "_jw_revert_count": 58,
+      "_transitioned_at": "2026-12-09",
+      "_jw_revert_count": 59,
       "_jw_legacy_last_check": "2026-11-18",
       "_jw_revert_reason": "justwatch_no_match",
-      "_jw_reverted_at": "2026-12-08"
+      "_jw_reverted_at": "2026-12-09"
     },
     "1773797": {
       "title": "PHINDA",
@@ -292609,11 +292705,11 @@
       "_discovery_source": "provider_availability_check",
       "enriched": false,
       "enrichment_date": null,
-      "_transitioned_at": "2026-12-08",
-      "_jw_revert_count": 57,
+      "_transitioned_at": "2026-12-09",
+      "_jw_revert_count": 58,
       "_jw_legacy_last_check": "2026-11-18",
       "_jw_revert_reason": "justwatch_no_match",
-      "_jw_reverted_at": "2026-12-08"
+      "_jw_reverted_at": "2026-12-09"
     },
     "1773786": {
       "title": "A Long Way to Go",
@@ -303413,12 +303509,28 @@
     "1768029": {
       "title": "Grandmasters",
       "year": 2026,
-      "status": "tracking",
+      "status": "available",
       "intake_date": "2026-10-11",
-      "digital_date": null,
-      "providers": {},
+      "digital_date": "2026-12-09",
+      "providers": {
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Fandango At Home"
+        ],
+        "buy": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Fandango At Home"
+        ],
+        "streaming": []
+      },
       "intake_pass": "B",
-      "has_providers": false
+      "has_providers": true,
+      "_discovery_source": "provider_availability_check",
+      "enriched": true,
+      "enrichment_date": "2026-12-09",
+      "_transitioned_at": "2026-12-09"
     },
     "1760621": {
       "title": "The Whisper of Sunlight",
@@ -318674,12 +318786,22 @@
     "1327835": {
       "title": "Mookuthi Amman 2",
       "year": 2026,
-      "status": "tracking",
+      "status": "available",
       "intake_date": "2026-11-06",
-      "digital_date": null,
-      "providers": {},
+      "digital_date": "2026-12-09",
+      "providers": {
+        "rent": [],
+        "buy": [],
+        "streaming": [
+          "Hulu"
+        ]
+      },
       "intake_pass": "B",
-      "has_providers": false
+      "has_providers": true,
+      "_discovery_source": "provider_availability_check",
+      "enriched": true,
+      "enrichment_date": "2026-12-09",
+      "_transitioned_at": "2026-12-09"
     },
     "1247305": {
       "title": "When We Become Wind",
@@ -323175,12 +323297,24 @@
     "1445172": {
       "title": "Dark Chocolate",
       "year": 2026,
-      "status": "tracking",
+      "status": "available",
       "intake_date": "2026-11-13",
-      "digital_date": null,
-      "providers": {},
+      "digital_date": "2026-12-09",
+      "providers": {
+        "rent": [
+          "Amazon Video"
+        ],
+        "buy": [
+          "Amazon Video"
+        ],
+        "streaming": []
+      },
       "intake_pass": "B",
-      "has_providers": false
+      "has_providers": true,
+      "_discovery_source": "provider_availability_check",
+      "enriched": true,
+      "enrichment_date": "2026-12-09",
+      "_transitioned_at": "2026-12-09"
     },
     "1424261": {
       "title": "UK Holiday",
@@ -324984,12 +325118,12 @@
       "enriched": false,
       "enrichment_date": null,
       "_discovery_source": "tmdb_type4",
-      "_transitioned_at": "2026-12-08",
-      "_jw_revert_count": 25,
+      "_transitioned_at": "2026-12-09",
+      "_jw_revert_count": 26,
       "_jw_legacy_last_check": "2026-11-18",
       "_jw_last_checked": "2026-11-20",
       "_jw_revert_reason": "justwatch_no_match",
-      "_jw_reverted_at": "2026-12-08"
+      "_jw_reverted_at": "2026-12-09"
     },
     "1798903": {
       "title": "KILL/SAVE",
@@ -333775,7 +333909,8 @@
       "has_providers": false,
       "_jw_revert_count": 4,
       "_jw_revert_reason": "justwatch_no_match",
-      "_jw_reverted_at": "2026-12-05"
+      "_jw_reverted_at": "2026-12-05",
+      "_skip_provider_discovery": true
     },
     "1824685": {
       "title": "Who Killed the Banker’s Widow?",
@@ -334047,7 +334182,8 @@
       "_discovery_source": "provider_availability_check",
       "_jw_revert_count": 4,
       "_jw_revert_reason": "justwatch_no_match",
-      "_jw_reverted_at": "2026-12-05"
+      "_jw_reverted_at": "2026-12-05",
+      "_skip_provider_discovery": true
     },
     "1827408": {
       "title": "Kanojo ni Attara, Yoroshiku to",
@@ -334408,7 +334544,7 @@
       "providers": {},
       "intake_pass": "B",
       "has_providers": false,
-      "_jw_revert_count": 1,
+      "_jw_revert_count": 2,
       "_jw_revert_reason": "justwatch_no_match",
       "_jw_reverted_at": "2026-12-08"
     },
@@ -334537,7 +334673,7 @@
       "providers": {},
       "intake_pass": "A",
       "has_providers": false,
-      "_jw_revert_count": 3,
+      "_jw_revert_count": 4,
       "_jw_revert_reason": "justwatch_no_match",
       "_jw_reverted_at": "2026-12-06"
     },
@@ -334551,7 +334687,8 @@
       "intake_pass": "A",
       "_jw_revert_count": 4,
       "_jw_revert_reason": "justwatch_no_match",
-      "_jw_reverted_at": "2026-12-05"
+      "_jw_reverted_at": "2026-12-05",
+      "_skip_provider_discovery": true
     },
     "1858460": {
       "title": "Sechs Millionen. Und Einer",
@@ -334786,7 +334923,7 @@
       "providers": {},
       "intake_pass": "A",
       "has_providers": false,
-      "_jw_revert_count": 2,
+      "_jw_revert_count": 3,
       "_jw_revert_reason": "justwatch_no_match",
       "_jw_reverted_at": "2026-12-07"
     },
@@ -334835,7 +334972,7 @@
       "providers": {},
       "intake_pass": "A",
       "has_providers": false,
-      "_jw_revert_count": 2,
+      "_jw_revert_count": 3,
       "_jw_revert_reason": "justwatch_no_match",
       "_jw_reverted_at": "2026-12-07"
     },
@@ -334971,6 +335108,7 @@
         "rent": [],
         "buy": [],
         "streaming": [
+          "fuboTV",
           "Philo",
           "Hallmark+ Amazon Channel",
           "Hallmark+ Apple TV channel",
@@ -334980,7 +335118,7 @@
       "intake_pass": "B",
       "has_providers": true,
       "_discovery_source": "provider_availability_check",
-      "_jw_revert_count": 1,
+      "_jw_revert_count": 2,
       "_jw_revert_reason": "justwatch_no_valid_offers",
       "_jw_reverted_at": "2026-12-08"
     },
@@ -335063,7 +335201,7 @@
       "intake_pass": "B",
       "has_providers": true,
       "_discovery_source": "provider_availability_check",
-      "_jw_revert_count": 3,
+      "_jw_revert_count": 4,
       "_jw_revert_reason": "justwatch_no_valid_offers",
       "_jw_reverted_at": "2026-12-06"
     },
@@ -335186,7 +335324,7 @@
       "digital_date": "2026-12-06",
       "providers": {},
       "intake_pass": "A",
-      "_jw_revert_count": 2,
+      "_jw_revert_count": 3,
       "_jw_revert_reason": "justwatch_no_match",
       "_jw_reverted_at": "2026-12-07"
     },
@@ -335634,6 +335772,278 @@
       "intake_date": "2026-12-08",
       "networks": [
         "Channel 3"
+      ],
+      "has_providers": false
+    },
+    "1872685": {
+      "title": "2026 Rock & Roll Hall of Fame Induction Ceremony",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-09",
+      "digital_date": "2026-12-09",
+      "providers": {},
+      "intake_pass": "A",
+      "_jw_revert_count": 1,
+      "_jw_revert_reason": "justwatch_no_match",
+      "_jw_reverted_at": "2026-12-09"
+    },
+    "1860468": {
+      "title": "Alan Jackson: The Last Show",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-09",
+      "digital_date": "2026-12-09",
+      "providers": {},
+      "intake_pass": "A",
+      "_jw_revert_count": 1,
+      "_jw_revert_reason": "justwatch_no_valid_offers",
+      "_jw_reverted_at": "2026-12-09"
+    },
+    "649609": {
+      "title": "Renfield",
+      "year": 2023,
+      "status": "available",
+      "intake_date": "2026-12-09",
+      "digital_date": "2023-05-02",
+      "providers": {
+        "rent": [],
+        "buy": [],
+        "streaming": []
+      },
+      "intake_pass": "A",
+      "has_providers": true,
+      "enriched": true,
+      "enrichment_date": "2026-12-09",
+      "_discovery_source": "tmdb_type4",
+      "_transitioned_at": "2026-12-09"
+    },
+    "14836": {
+      "title": "Coraline",
+      "year": 2026,
+      "status": "available",
+      "intake_date": "2026-12-09",
+      "digital_date": "2026-12-08",
+      "providers": {
+        "rent": [],
+        "buy": [],
+        "streaming": []
+      },
+      "intake_pass": "A",
+      "has_providers": true,
+      "enriched": true,
+      "enrichment_date": "2026-12-09",
+      "_discovery_source": "tmdb_type4",
+      "_transitioned_at": "2026-12-09"
+    },
+    "1872421": {
+      "title": "我家有个孙悟空",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-09",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1865607": {
+      "title": "Agente de élite",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-09",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1865115": {
+      "title": "The Blind Cook",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-09",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1861786": {
+      "title": "Henyo",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-09",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1861777": {
+      "title": "40 Days",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-09",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1849707": {
+      "title": "Mika « Spinning Out Tour » au Forest National de Bruxelles",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-09",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1830950": {
+      "title": "Juf Braaksel en het meesterbrein",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-09",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1830911": {
+      "title": "Poems of the Rainy Season",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-09",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1796982": {
+      "title": "Three Weeks Under the Sea",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-09",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1781301": {
+      "title": "Women of Sin",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-09",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1751823": {
+      "title": "Tanger blues",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-09",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1653278": {
+      "title": "Bluefish",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-09",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1421967": {
+      "title": "Violette",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-09",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "tv_345208": {
+      "title": "Dokument inifrån: Vittnet",
+      "content_type": "limited_series",
+      "tmdb_id": 345208,
+      "status": "tracking",
+      "first_air_date": "2026-12-09",
+      "digital_date": "2026-12-09",
+      "episode_count": 3,
+      "runtime": null,
+      "poster": "https://image.tmdb.org/t/p/w500/d8VjDpCNpi6KLN5pvH4Y606oIrb.jpg",
+      "synopsis": "",
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "original_language": "sv",
+      "providers": {
+        "streaming": [],
+        "rent": [],
+        "buy": []
+      },
+      "intake_date": "2026-12-09",
+      "networks": [
+        "SVT1"
+      ],
+      "has_providers": false
+    },
+    "tv_338215": {
+      "title": "The Riot",
+      "content_type": "limited_series",
+      "tmdb_id": 338215,
+      "status": "tracking",
+      "first_air_date": "2026-12-09",
+      "digital_date": "2026-12-09",
+      "episode_count": 6,
+      "runtime": null,
+      "poster": "https://image.tmdb.org/t/p/w500/iVDjQgaZIvwUAHcUUoEvn5OUloU.jpg",
+      "synopsis": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard.",
+      "genres": [
+        "Drama"
+      ],
+      "original_language": "pl",
+      "providers": {
+        "streaming": [],
+        "rent": [],
+        "buy": []
+      },
+      "intake_date": "2026-12-09",
+      "networks": [
+        "Netflix"
+      ],
+      "has_providers": false
+    },
+    "tv_345248": {
+      "title": "Indonesiens Naturwunder",
+      "content_type": "limited_series",
+      "tmdb_id": 345248,
+      "status": "tracking",
+      "first_air_date": "2026-11-17",
+      "digital_date": "2026-11-17",
+      "episode_count": 4,
+      "runtime": null,
+      "poster": "https://image.tmdb.org/t/p/w500/wzjsABAYLy8cPRJum1sFrKR5sDP.jpg",
+      "synopsis": "",
+      "genres": [
+        "Documentary"
+      ],
+      "original_language": "de",
+      "providers": {
+        "streaming": [],
+        "rent": [],
+        "buy": []
+      },
+      "intake_date": "2026-12-09",
+      "networks": [
+        "NDR Fernsehen",
+        "SWR Fernsehen",
+        "terra mater studios",
+        "National Geographic WILD (ES)"
       ],
       "has_providers": false
     }
