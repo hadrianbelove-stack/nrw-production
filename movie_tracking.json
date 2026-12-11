@@ -21611,7 +21611,7 @@
       "discovery_pass": "B",
       "has_providers": false,
       "year": 2025,
-      "_jw_revert_count": 1,
+      "_jw_revert_count": 2,
       "_jw_revert_reason": "justwatch_no_match",
       "_jw_reverted_at": "2026-12-09"
     },
@@ -37747,13 +37747,22 @@
     },
     "1555749": {
       "title": "Fragments of Herstory",
-      "status": "tracking",
+      "status": "available",
       "first_seen": "2025-11-11",
-      "digital_date": null,
-      "providers": {},
+      "digital_date": "2026-12-11",
+      "providers": {
+        "rent": [],
+        "buy": [],
+        "streaming": []
+      },
       "discovery_pass": "B",
-      "has_providers": false,
-      "year": 2025
+      "has_providers": true,
+      "year": 2025,
+      "_virtual_screening": true,
+      "_discovery_source": "provider_availability_check",
+      "enriched": false,
+      "enrichment_date": null,
+      "_transitioned_at": "2026-12-11"
     },
     "1547689": {
       "title": "Caravaggio",
@@ -74743,12 +74752,12 @@
       "_discovery_source": "provider_availability_check",
       "enriched": false,
       "enrichment_date": null,
-      "_transitioned_at": "2026-12-09",
-      "_jw_revert_count": 32,
+      "_transitioned_at": "2026-12-11",
+      "_jw_revert_count": 33,
       "_jw_legacy_last_check": "2026-11-18",
       "_jw_last_checked": "2026-11-20",
       "_jw_revert_reason": "justwatch_no_match",
-      "_jw_reverted_at": "2026-12-09"
+      "_jw_reverted_at": "2026-12-11"
     },
     "1388037": {
       "title": "Assalto à Brasileira",
@@ -108930,12 +108939,24 @@
       "title": "2 + 1 Girls",
       "status": "tracking",
       "first_seen": "2026-01-04",
-      "digital_date": null,
-      "providers": {},
+      "digital_date": "2026-12-11",
+      "providers": {
+        "rent": [
+          "Amazon Video"
+        ],
+        "buy": [
+          "Amazon Video"
+        ],
+        "streaming": []
+      },
       "intake_pass": "backfill",
-      "has_providers": false,
+      "has_providers": true,
       "year": 2025,
-      "premiere_date": "2025-07-04"
+      "premiere_date": "2025-07-04",
+      "_discovery_source": "provider_availability_check",
+      "_jw_revert_count": 1,
+      "_jw_revert_reason": "justwatch_no_match",
+      "_jw_reverted_at": "2026-12-11"
     },
     "1508889": {
       "title": "Show Time",
@@ -119190,18 +119211,21 @@
       "providers": {
         "rent": [],
         "buy": [],
-        "streaming": []
+        "streaming": [
+          "fuboTV"
+        ]
       },
       "intake_pass": "C",
       "festival": "Cannes",
-      "has_providers": false,
+      "has_providers": true,
       "_discovery_source": "provider_availability_check",
       "_jw_revert_count": 5,
       "_jw_revert_reason": "justwatch_no_valid_offers",
       "_jw_reverted_at": "2026-10-15",
       "_jw_legacy_last_check": "2026-10-18",
       "_jw_last_refuted": "2026-11-20",
-      "_jw_last_checked": "2026-11-20"
+      "_jw_last_checked": "2026-11-20",
+      "_skip_provider_discovery": true
     },
     "1280480": {
       "title": "Walking in the Movies",
@@ -121016,7 +121040,7 @@
       "_screening_returned_at": "2026-11-19",
       "_screening_ended": "2026-09-14",
       "digital_date": "2026-12-09",
-      "_jw_revert_count": 1,
+      "_jw_revert_count": 2,
       "_jw_revert_reason": "justwatch_no_valid_offers",
       "_jw_reverted_at": "2026-12-09"
     },
@@ -130605,13 +130629,32 @@
     "1480423": {
       "title": "A Simple Soldier",
       "year": 2025,
-      "status": "tracking",
+      "status": "available",
       "first_seen": "2026-01-06",
-      "digital_date": null,
-      "providers": {},
+      "digital_date": "2026-12-11",
+      "providers": {
+        "rent": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Google Play Movies",
+          "YouTube",
+          "Jolt Film"
+        ],
+        "buy": [
+          "Amazon Video",
+          "Apple TV Store",
+          "Google Play Movies",
+          "YouTube"
+        ],
+        "streaming": []
+      },
       "intake_pass": "C",
       "festival": "Toronto/TIFF",
-      "has_providers": false
+      "has_providers": true,
+      "_discovery_source": "provider_availability_check",
+      "enriched": true,
+      "enrichment_date": "2026-12-11",
+      "_transitioned_at": "2026-12-11"
     },
     "1468574": {
       "title": "Blueberry Grunt",
@@ -132197,7 +132240,8 @@
       "_discovery_source": "provider_availability_check",
       "_jw_revert_count": 4,
       "_jw_revert_reason": "justwatch_no_match",
-      "_jw_reverted_at": "2026-12-06"
+      "_jw_reverted_at": "2026-12-06",
+      "_skip_provider_discovery": true
     },
     "1330385": {
       "title": "Thelma's Perfect Birthday",
@@ -197132,7 +197176,8 @@
       "_discovery_source": "provider_availability_check",
       "_jw_revert_count": 4,
       "_jw_revert_reason": "justwatch_no_valid_offers",
-      "_jw_reverted_at": "2026-12-06"
+      "_jw_reverted_at": "2026-12-06",
+      "_skip_provider_discovery": true
     },
     "1159831": {
       "title": "The Bride!",
@@ -231884,7 +231929,8 @@
       "_jw_revert_count": 4,
       "_jw_legacy_last_check": "2026-06-25",
       "_jw_last_refuted": "2026-11-20",
-      "_jw_last_checked": "2026-11-20"
+      "_jw_last_checked": "2026-11-20",
+      "_skip_provider_discovery": true
     },
     "9799": {
       "title": "The Fast and the Furious",
@@ -237945,12 +237991,24 @@
     "1700844": {
       "title": "I Am Ryan",
       "year": 2026,
-      "status": "tracking",
+      "status": "available",
       "intake_date": "2026-05-23",
-      "digital_date": null,
-      "providers": {},
+      "digital_date": "2026-12-11",
+      "providers": {
+        "rent": [
+          "Apple TV Store"
+        ],
+        "buy": [
+          "Apple TV Store"
+        ],
+        "streaming": []
+      },
       "intake_pass": "B",
-      "has_providers": false
+      "has_providers": true,
+      "_discovery_source": "provider_availability_check",
+      "enriched": true,
+      "enrichment_date": "2026-12-11",
+      "_transitioned_at": "2026-12-11"
     },
     "1700686": {
       "title": "I Didn't Do It",
@@ -242030,7 +242088,8 @@
       "_jw_revert_count": 4,
       "_jw_legacy_last_check": "2026-08-27",
       "_jw_last_refuted": "2026-11-20",
-      "_jw_last_checked": "2026-11-20"
+      "_jw_last_checked": "2026-11-20",
+      "_skip_provider_discovery": true
     },
     "1087393": {
       "title": "The Leader",
@@ -249611,16 +249670,16 @@
         ]
       },
       "intake_pass": "A",
-      "_jw_revert_count": 77,
+      "_jw_revert_count": 78,
       "has_providers": true,
       "enriched": false,
       "enrichment_date": null,
       "_discovery_source": "tmdb_type4",
-      "_transitioned_at": "2026-12-09",
+      "_transitioned_at": "2026-12-11",
       "_jw_legacy_last_check": "2026-11-18",
       "_skip_provider_discovery": true,
       "_jw_revert_reason": "justwatch_no_match",
-      "_jw_reverted_at": "2026-12-09"
+      "_jw_reverted_at": "2026-12-11"
     },
     "1631572": {
       "title": "Meet Me in the Margins",
@@ -264497,12 +264556,12 @@
       "_discovery_source": "provider_availability_check",
       "enriched": false,
       "enrichment_date": null,
-      "_transitioned_at": "2026-12-09",
-      "_jw_revert_count": 42,
+      "_transitioned_at": "2026-12-11",
+      "_jw_revert_count": 43,
       "_jw_legacy_last_check": "2026-11-18",
       "_jw_last_checked": "2026-11-20",
       "_jw_revert_reason": "justwatch_no_match",
-      "_jw_reverted_at": "2026-12-09"
+      "_jw_reverted_at": "2026-12-11"
     },
     "1728407": {
       "title": "2026 &TEAM CONCERT TOUR 'BLAZE THE WAY' in JAPAN",
@@ -277077,11 +277136,11 @@
       "_discovery_source": "provider_availability_check",
       "enriched": false,
       "enrichment_date": null,
-      "_transitioned_at": "2026-12-09",
-      "_jw_revert_count": 59,
+      "_transitioned_at": "2026-12-11",
+      "_jw_revert_count": 60,
       "_jw_legacy_last_check": "2026-11-18",
       "_jw_revert_reason": "justwatch_no_match",
-      "_jw_reverted_at": "2026-12-09"
+      "_jw_reverted_at": "2026-12-11"
     },
     "1431448": {
       "title": "Ithaqua",
@@ -278983,7 +279042,7 @@
       "intake_pass": "C",
       "festival": "Venice",
       "has_providers": false,
-      "_jw_revert_count": 3,
+      "_jw_revert_count": 4,
       "_jw_revert_reason": "justwatch_no_valid_offers",
       "_jw_reverted_at": "2026-12-07"
     },
@@ -285344,12 +285403,24 @@
     "1734726": {
       "title": "America America 2",
       "year": 2026,
-      "status": "tracking",
+      "status": "available",
       "intake_date": "2026-09-11",
-      "digital_date": null,
-      "providers": {},
+      "digital_date": "2026-12-11",
+      "providers": {
+        "rent": [
+          "Amazon Video"
+        ],
+        "buy": [
+          "Amazon Video"
+        ],
+        "streaming": []
+      },
       "intake_pass": "B",
-      "has_providers": false
+      "has_providers": true,
+      "_discovery_source": "provider_availability_check",
+      "enriched": true,
+      "enrichment_date": "2026-12-11",
+      "_transitioned_at": "2026-12-11"
     },
     "1590653": {
       "title": "Maids to Order",
@@ -291320,7 +291391,10 @@
       "festival": "Fantastic Fest",
       "has_providers": false,
       "_discovery_source": "tmdb_type4",
-      "_is_preorder": true
+      "_is_preorder": true,
+      "_jw_revert_count": 1,
+      "_jw_revert_reason": "justwatch_no_valid_offers",
+      "_jw_reverted_at": "2026-12-11"
     },
     "tv_333002": {
       "title": "Blue Season",
@@ -292626,11 +292700,11 @@
       "_discovery_source": "provider_availability_check",
       "enriched": false,
       "enrichment_date": null,
-      "_transitioned_at": "2026-12-09",
-      "_jw_revert_count": 58,
+      "_transitioned_at": "2026-12-11",
+      "_jw_revert_count": 59,
       "_jw_legacy_last_check": "2026-11-18",
       "_jw_revert_reason": "justwatch_no_match",
-      "_jw_reverted_at": "2026-12-09"
+      "_jw_reverted_at": "2026-12-11"
     },
     "1773821": {
       "title": "Street Angel",
@@ -292680,11 +292754,11 @@
       "_discovery_source": "provider_availability_check",
       "enriched": false,
       "enrichment_date": null,
-      "_transitioned_at": "2026-12-09",
-      "_jw_revert_count": 59,
+      "_transitioned_at": "2026-12-11",
+      "_jw_revert_count": 60,
       "_jw_legacy_last_check": "2026-11-18",
       "_jw_revert_reason": "justwatch_no_match",
-      "_jw_reverted_at": "2026-12-09"
+      "_jw_reverted_at": "2026-12-11"
     },
     "1773797": {
       "title": "PHINDA",
@@ -292705,11 +292779,11 @@
       "_discovery_source": "provider_availability_check",
       "enriched": false,
       "enrichment_date": null,
-      "_transitioned_at": "2026-12-09",
-      "_jw_revert_count": 58,
+      "_transitioned_at": "2026-12-11",
+      "_jw_revert_count": 59,
       "_jw_legacy_last_check": "2026-11-18",
       "_jw_revert_reason": "justwatch_no_match",
-      "_jw_reverted_at": "2026-12-09"
+      "_jw_reverted_at": "2026-12-11"
     },
     "1773786": {
       "title": "A Long Way to Go",
@@ -308330,7 +308404,6 @@
       "has_providers": true,
       "_virtual_screening": true,
       "_discovery_source": "provider_availability_check",
-      "_is_preorder": true,
       "enriched": true,
       "enrichment_date": "2026-11-08",
       "_transitioned_at": "2026-11-08"
@@ -321725,12 +321798,23 @@
     "1733518": {
       "title": "Bouma",
       "year": 2026,
-      "status": "tracking",
+      "status": "available",
       "intake_date": "2026-11-12",
-      "digital_date": null,
-      "providers": {},
+      "digital_date": "2026-12-11",
+      "providers": {
+        "rent": [],
+        "buy": [],
+        "streaming": [
+          "Netflix",
+          "Netflix Standard with Ads"
+        ]
+      },
       "intake_pass": "B",
-      "has_providers": false
+      "has_providers": true,
+      "_discovery_source": "provider_availability_check",
+      "enriched": true,
+      "enrichment_date": "2026-12-11",
+      "_transitioned_at": "2026-12-11"
     },
     "1716213": {
       "title": "Pasukan 1000 Janda",
@@ -325118,12 +325202,12 @@
       "enriched": false,
       "enrichment_date": null,
       "_discovery_source": "tmdb_type4",
-      "_transitioned_at": "2026-12-09",
-      "_jw_revert_count": 26,
+      "_transitioned_at": "2026-12-11",
+      "_jw_revert_count": 27,
       "_jw_legacy_last_check": "2026-11-18",
       "_jw_last_checked": "2026-11-20",
       "_jw_revert_reason": "justwatch_no_match",
-      "_jw_reverted_at": "2026-12-09"
+      "_jw_reverted_at": "2026-12-11"
     },
     "1798903": {
       "title": "KILL/SAVE",
@@ -327239,7 +327323,7 @@
       "year": 2026,
       "status": "tracking",
       "intake_date": "2026-11-20",
-      "digital_date": "2026-11-26",
+      "digital_date": "2026-12-11",
       "providers": {},
       "intake_pass": "B",
       "_discovery_source": "tmdb_type4",
@@ -334544,7 +334628,7 @@
       "providers": {},
       "intake_pass": "B",
       "has_providers": false,
-      "_jw_revert_count": 2,
+      "_jw_revert_count": 3,
       "_jw_revert_reason": "justwatch_no_match",
       "_jw_reverted_at": "2026-12-08"
     },
@@ -334675,7 +334759,8 @@
       "has_providers": false,
       "_jw_revert_count": 4,
       "_jw_revert_reason": "justwatch_no_match",
-      "_jw_reverted_at": "2026-12-06"
+      "_jw_reverted_at": "2026-12-06",
+      "_skip_provider_discovery": true
     },
     "1418397": {
       "title": "Anchorless",
@@ -334923,7 +335008,7 @@
       "providers": {},
       "intake_pass": "A",
       "has_providers": false,
-      "_jw_revert_count": 3,
+      "_jw_revert_count": 4,
       "_jw_revert_reason": "justwatch_no_match",
       "_jw_reverted_at": "2026-12-07"
     },
@@ -335118,7 +335203,7 @@
       "intake_pass": "B",
       "has_providers": true,
       "_discovery_source": "provider_availability_check",
-      "_jw_revert_count": 2,
+      "_jw_revert_count": 3,
       "_jw_revert_reason": "justwatch_no_valid_offers",
       "_jw_reverted_at": "2026-12-08"
     },
@@ -335193,6 +335278,7 @@
         "buy": [],
         "streaming": [
           "fuboTV",
+          "Philo",
           "Hallmark+ Amazon Channel",
           "Hallmark+ Apple TV channel",
           "Hallmark TV Amazon Channel"
@@ -335203,7 +335289,8 @@
       "_discovery_source": "provider_availability_check",
       "_jw_revert_count": 4,
       "_jw_revert_reason": "justwatch_no_valid_offers",
-      "_jw_reverted_at": "2026-12-06"
+      "_jw_reverted_at": "2026-12-06",
+      "_skip_provider_discovery": true
     },
     "tv_343806": {
       "title": "Our Scottish Hotel",
@@ -335324,7 +335411,7 @@
       "digital_date": "2026-12-06",
       "providers": {},
       "intake_pass": "A",
-      "_jw_revert_count": 3,
+      "_jw_revert_count": 4,
       "_jw_revert_reason": "justwatch_no_match",
       "_jw_reverted_at": "2026-12-07"
     },
@@ -335783,21 +335870,27 @@
       "digital_date": "2026-12-09",
       "providers": {},
       "intake_pass": "A",
-      "_jw_revert_count": 1,
+      "_jw_revert_count": 2,
       "_jw_revert_reason": "justwatch_no_match",
       "_jw_reverted_at": "2026-12-09"
     },
     "1860468": {
       "title": "Alan Jackson: The Last Show",
       "year": 2026,
-      "status": "tracking",
+      "status": "available",
       "intake_date": "2026-12-09",
       "digital_date": "2026-12-09",
-      "providers": {},
+      "providers": {
+        "rent": [],
+        "buy": [],
+        "streaming": []
+      },
       "intake_pass": "A",
-      "_jw_revert_count": 1,
-      "_jw_revert_reason": "justwatch_no_valid_offers",
-      "_jw_reverted_at": "2026-12-09"
+      "has_providers": true,
+      "enriched": true,
+      "enrichment_date": "2026-12-11",
+      "_discovery_source": "tmdb_type4",
+      "_transitioned_at": "2026-12-11"
     },
     "649609": {
       "title": "Renfield",
@@ -335996,7 +336089,7 @@
       "title": "The Riot",
       "content_type": "limited_series",
       "tmdb_id": 338215,
-      "status": "tracking",
+      "status": "available",
       "first_air_date": "2026-12-09",
       "digital_date": "2026-12-09",
       "episode_count": 6,
@@ -336008,15 +336101,22 @@
       ],
       "original_language": "pl",
       "providers": {
-        "streaming": [],
         "rent": [],
-        "buy": []
+        "buy": [],
+        "streaming": [
+          "Netflix",
+          "Netflix Standard with Ads"
+        ]
       },
       "intake_date": "2026-12-09",
       "networks": [
         "Netflix"
       ],
-      "has_providers": false
+      "has_providers": true,
+      "_discovery_source": "provider_availability_check",
+      "enriched": true,
+      "enrichment_date": "2026-12-11",
+      "_transitioned_at": "2026-12-11"
     },
     "tv_345248": {
       "title": "Indonesiens Naturwunder",
@@ -336044,6 +336144,1188 @@
         "SWR Fernsehen",
         "terra mater studios",
         "National Geographic WILD (ES)"
+      ],
+      "has_providers": false
+    },
+    "1866437": {
+      "title": "Count On Me",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": "2026-12-11",
+      "providers": {},
+      "intake_pass": "A",
+      "_jw_revert_count": 1,
+      "_jw_revert_reason": "justwatch_no_match",
+      "_jw_reverted_at": "2026-12-11"
+    },
+    "1857257": {
+      "title": "Emilio",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": "2026-12-11",
+      "providers": {},
+      "intake_pass": "A",
+      "_jw_revert_count": 1,
+      "_jw_revert_reason": "justwatch_no_match",
+      "_jw_reverted_at": "2026-12-11"
+    },
+    "1852438": {
+      "title": "Catching the Beetlejorse",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": "2026-12-11",
+      "providers": {},
+      "intake_pass": "A",
+      "_jw_revert_count": 1,
+      "_jw_revert_reason": "justwatch_no_match",
+      "_jw_reverted_at": "2026-12-11"
+    },
+    "1824565": {
+      "title": "As Good As Dead 2",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": "2026-12-11",
+      "providers": {},
+      "intake_pass": "A",
+      "_jw_revert_count": 1,
+      "_jw_revert_reason": "justwatch_no_valid_offers",
+      "_jw_reverted_at": "2026-12-11"
+    },
+    "1770811": {
+      "title": "A Mother For An Hour",
+      "year": 2026,
+      "status": "available",
+      "intake_date": "2026-12-11",
+      "digital_date": "2026-12-11",
+      "providers": {
+        "rent": [],
+        "buy": [],
+        "streaming": []
+      },
+      "intake_pass": "A",
+      "has_providers": true,
+      "enriched": true,
+      "enrichment_date": "2026-12-11",
+      "_discovery_source": "tmdb_type4",
+      "_transitioned_at": "2026-12-11"
+    },
+    "1739210": {
+      "title": "Donostia",
+      "year": 2026,
+      "status": "available",
+      "intake_date": "2026-12-11",
+      "digital_date": "2026-12-11",
+      "providers": {
+        "rent": [],
+        "buy": [],
+        "streaming": []
+      },
+      "intake_pass": "A",
+      "has_providers": true,
+      "enriched": true,
+      "enrichment_date": "2026-12-11",
+      "_discovery_source": "tmdb_type4",
+      "_transitioned_at": "2026-12-11"
+    },
+    "1623160": {
+      "title": "Proxies",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": "2026-12-11",
+      "providers": {},
+      "intake_pass": "A",
+      "_jw_revert_count": 1,
+      "_jw_revert_reason": "justwatch_no_valid_offers",
+      "_jw_reverted_at": "2026-12-11"
+    },
+    "1515392": {
+      "title": "Bad Day",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": "2026-12-11",
+      "providers": {},
+      "intake_pass": "A",
+      "_jw_revert_count": 1,
+      "_jw_revert_reason": "justwatch_no_valid_offers",
+      "_jw_reverted_at": "2026-12-11"
+    },
+    "881212": {
+      "title": "Fixation",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": "2026-12-11",
+      "providers": {},
+      "intake_pass": "A",
+      "_jw_revert_count": 1,
+      "_jw_revert_reason": "justwatch_no_valid_offers",
+      "_jw_reverted_at": "2026-12-11"
+    },
+    "1625106": {
+      "title": "Permafrost",
+      "year": 2026,
+      "status": "available",
+      "intake_date": "2026-12-11",
+      "digital_date": "2026-12-10",
+      "providers": {
+        "rent": [],
+        "buy": [],
+        "streaming": []
+      },
+      "intake_pass": "A",
+      "has_providers": true,
+      "enriched": true,
+      "enrichment_date": "2026-12-11",
+      "_discovery_source": "tmdb_type4",
+      "_transitioned_at": "2026-12-11"
+    },
+    "1226578": {
+      "title": "Longlegs",
+      "year": 2024,
+      "status": "available",
+      "intake_date": "2026-12-11",
+      "digital_date": "2024-08-23",
+      "providers": {
+        "rent": [],
+        "buy": [],
+        "streaming": []
+      },
+      "intake_pass": "A",
+      "has_providers": true,
+      "enriched": true,
+      "enrichment_date": "2026-12-11",
+      "_discovery_source": "tmdb_type4",
+      "_transitioned_at": "2026-12-11"
+    },
+    "1873371": {
+      "title": "Chris Tcholakian Spends 24 Hours as a Twitch Streamer",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": "2026-12-08",
+      "providers": {},
+      "intake_pass": "A",
+      "_jw_revert_count": 1,
+      "_jw_revert_reason": "justwatch_no_match",
+      "_jw_reverted_at": "2026-12-11"
+    },
+    "1875019": {
+      "title": "Cheranaattu Yaanai Thantham",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1874987": {
+      "title": "Sai Padananda",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1874806": {
+      "title": "Murder, He Wrote",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1874741": {
+      "title": "Guru: The Mentor",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1874723": {
+      "title": "America Aavi",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1871929": {
+      "title": "Mayaye 2026",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1870415": {
+      "title": "Gursheed Mohamad Singh",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1859335": {
+      "title": "Le Grand Rendez-Vous de la Fédération Wallonie-Bruxelles 2026",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1859290": {
+      "title": "Gospel pour 100 voix au Dôme de Paris",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1856544": {
+      "title": "Vadamanjuviratu",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1848569": {
+      "title": "劇場版 ブルーインパルスの空へ",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1848483": {
+      "title": "Imka Em Anukoledhu",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1841655": {
+      "title": "Raiden",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1830881": {
+      "title": "The Golden Snowflake Heist",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1828539": {
+      "title": "Questo e molto altro ho sognato",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1827794": {
+      "title": "Escondites",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1785714": {
+      "title": "Earthlings in Love",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1785664": {
+      "title": "Monster in Sheep's Clothing",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1759822": {
+      "title": "The Chain of Roses",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1750538": {
+      "title": "Tunnel 26: The Curse Beneath the Mountain",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1741752": {
+      "title": "Super Space Sheriff Gavan Infinity VS Raiya",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1648189": {
+      "title": "Arivu",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1605999": {
+      "title": "Dos + Dos",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1574274": {
+      "title": "Ripple in a Pond of Blood",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1552504": {
+      "title": "The Holiday Trilogy",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1545526": {
+      "title": "Nova : Phase 1 - The Arrival",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1504630": {
+      "title": "Mysaa",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1492146": {
+      "title": "American Baby",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1430010": {
+      "title": "The Bitch Pack",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1404362": {
+      "title": "Mr. Bhaarath",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1304939": {
+      "title": "Jasmine & Jambo",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1250854": {
+      "title": "Duped (The Jezbel Experience)",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "927711": {
+      "title": "The Matadors",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "303313": {
+      "title": "Rayavalasa",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1867158": {
+      "title": "Escort Storm",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1864852": {
+      "title": "Otello",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1863874": {
+      "title": "Animals",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1863474": {
+      "title": "Rajakkal",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1862693": {
+      "title": "Iris",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1861018": {
+      "title": "Openers",
+      "year": 2026,
+      "status": "available",
+      "intake_date": "2026-12-11",
+      "digital_date": "2026-12-11",
+      "providers": {
+        "rent": [],
+        "buy": [],
+        "streaming": []
+      },
+      "intake_pass": "B",
+      "_virtual_screening": true,
+      "has_providers": true,
+      "_discovery_source": "provider_availability_check",
+      "enriched": true,
+      "enrichment_date": "2026-12-11",
+      "_transitioned_at": "2026-12-11"
+    },
+    "1860772": {
+      "title": "All in Blue",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1860136": {
+      "title": "Learning By Doing",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1858317": {
+      "title": "Punchline : L'art de la répartie",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1858182": {
+      "title": "Stage Fright",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": "2026-11-18",
+      "providers": {},
+      "intake_pass": "B",
+      "_jw_revert_count": 1,
+      "_jw_revert_reason": "justwatch_no_match",
+      "_jw_reverted_at": "2026-12-11"
+    },
+    "1855273": {
+      "title": "Karry Wang’s Concert: The Tide, Endlessly",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1843388": {
+      "title": "The Baphnom Cursed",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1843371": {
+      "title": "Demantia",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1837194": {
+      "title": "Igau",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1829507": {
+      "title": "NBC100: The Live Celebration",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1824011": {
+      "title": "Kinley und der Ruf der Wildnis",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1814915": {
+      "title": "Musí se žít",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1771024": {
+      "title": "12 Mile: Guiding the Archipelago",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1727974": {
+      "title": "First Cuts are the Deepest",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1721627": {
+      "title": "Skeer",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1644597": {
+      "title": "Yolki 13",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1630790": {
+      "title": "Die Heilung – Eine Geschichte vom Weitermachen",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1552709": {
+      "title": "Yann Marguet - Exister, définition",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1551904": {
+      "title": "Yesterday Island",
+      "year": 2025,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1541982": {
+      "title": "Àvia el jardín de la memoria",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1472651": {
+      "title": "Talented",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1420858": {
+      "title": "Low Light",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1401364": {
+      "title": "Perpetual Adolescent",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1398505": {
+      "title": "Jani Be Good",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1386749": {
+      "title": "Merry Missed Connection",
+      "year": 2025,
+      "status": "available",
+      "intake_date": "2026-12-11",
+      "digital_date": "2026-12-11",
+      "providers": {
+        "rent": [
+          "Amazon Video",
+          "Google Play Movies",
+          "YouTube",
+          "Fandango At Home",
+          "Plex"
+        ],
+        "buy": [
+          "Amazon Video",
+          "Google Play Movies",
+          "YouTube",
+          "Fandango At Home"
+        ],
+        "streaming": [
+          "Netflix",
+          "Philo",
+          "Netflix Standard with Ads"
+        ]
+      },
+      "intake_pass": "B",
+      "has_providers": true,
+      "_discovery_source": "provider_availability_check",
+      "enriched": true,
+      "enrichment_date": "2026-12-11",
+      "_transitioned_at": "2026-12-11"
+    },
+    "1289720": {
+      "title": "Pok Ame Ame",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1168320": {
+      "title": "Sara",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "634091": {
+      "title": "Родная кровь",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1874996": {
+      "title": "Macskafogó 40",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1874729": {
+      "title": "A few other women",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1873309": {
+      "title": "CANDY TUNE JAPAN TOUR 2026 -AUTUMN- 『CANDY CIRCUS』",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "1197022": {
+      "title": "Dwarfhammer",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "16130": {
+      "title": "La Classe américaine",
+      "year": 2026,
+      "status": "tracking",
+      "intake_date": "2026-12-11",
+      "digital_date": null,
+      "providers": {},
+      "intake_pass": "B",
+      "has_providers": false
+    },
+    "tv_344831": {
+      "title": "The Amazing Digital Circus: SIDESHOW",
+      "content_type": "limited_series",
+      "tmdb_id": 344831,
+      "status": "tracking",
+      "first_air_date": "2026-12-11",
+      "digital_date": "2026-12-11",
+      "episode_count": 7,
+      "runtime": null,
+      "poster": "https://image.tmdb.org/t/p/w500/hLjMViEXxxJEWTVuslrW07PC0QX.jpg",
+      "synopsis": "A 7-episode mini-series that follows the gang's adventures and pastimes before, between, and maybe even after the events of the main show.",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "original_language": "en",
+      "providers": {
+        "streaming": [],
+        "rent": [],
+        "buy": []
+      },
+      "intake_date": "2026-12-11",
+      "networks": [
+        "YouTube"
+      ],
+      "has_providers": false
+    },
+    "tv_342166": {
+      "title": "Endless River",
+      "content_type": "limited_series",
+      "tmdb_id": 342166,
+      "status": "tracking",
+      "first_air_date": "2026-12-11",
+      "digital_date": "2026-12-11",
+      "episode_count": 4,
+      "runtime": 194,
+      "poster": "https://image.tmdb.org/t/p/w500/1ktO6ktENlLZ5fFGSyeYM54I2DU.jpg",
+      "synopsis": "This powerful four-part documentary series explores the life and legacy of South Africa’s musical icon, Anton Goosen. From his early defiance against Apartheid’s censorship to his groundbreaking success and influence on Afrikaans rock, it captures Goosen’s remarkable journey. With rare interviews, lost footage, key performances, and rise to fame, it chronicles his revolutionary impact on the music scene – shaping South African culture and music over five decades.",
+      "genres": [
+        "Documentary"
+      ],
+      "original_language": "af",
+      "providers": {
+        "streaming": [],
+        "rent": [],
+        "buy": []
+      },
+      "intake_date": "2026-12-11",
+      "networks": [],
+      "has_providers": false
+    },
+    "tv_341831": {
+      "title": "Riviersonderend",
+      "content_type": "limited_series",
+      "tmdb_id": 341831,
+      "status": "tracking",
+      "first_air_date": "2026-12-11",
+      "digital_date": "2026-12-11",
+      "episode_count": 4,
+      "runtime": 194,
+      "poster": "https://image.tmdb.org/t/p/w500/iy1GQuLSNT7Opxs36WXzWDmh1OZ.jpg",
+      "synopsis": "This powerful four-part documentary series explores the life and legacy of South Africa’s musical icon, Anton Goosen. From his early defiance against Apartheid’s censorship to his groundbreaking success and influence on Afrikaans rock, it captures Goosen’s remarkable journey. With rare interviews, lost footage, key performances, and rise to fame, it chronicles his revolutionary impact on the music scene – shaping South African culture and music over five decades.",
+      "genres": [
+        "Documentary"
+      ],
+      "original_language": "af",
+      "providers": {
+        "streaming": [],
+        "rent": [],
+        "buy": []
+      },
+      "intake_date": "2026-12-11",
+      "networks": [],
+      "has_providers": false
+    },
+    "tv_343253": {
+      "title": "Timberlake",
+      "content_type": "limited_series",
+      "tmdb_id": 343253,
+      "status": "tracking",
+      "first_air_date": "2026-12-10",
+      "digital_date": "2026-12-10",
+      "episode_count": 4,
+      "runtime": null,
+      "poster": "https://image.tmdb.org/t/p/w500/AiiQODMn4rRUOCrIYEABnKyqbnD.jpg",
+      "synopsis": "After 30 years of unparalleled success and relentless scrutiny, Justin Timberlake looks at his life today and reckons with the drama, the headlines, and the cost of never slowing down.",
+      "genres": [
+        "Documentary"
+      ],
+      "original_language": "en",
+      "providers": {
+        "streaming": [],
+        "rent": [],
+        "buy": []
+      },
+      "intake_date": "2026-12-11",
+      "networks": [
+        "Apple TV"
+      ],
+      "has_providers": false
+    },
+    "tv_319022": {
+      "title": "Hate Me Love Me",
+      "content_type": "limited_series",
+      "tmdb_id": 319022,
+      "status": "tracking",
+      "first_air_date": "2026-12-10",
+      "digital_date": "2026-12-10",
+      "episode_count": 8,
+      "runtime": null,
+      "poster": "https://image.tmdb.org/t/p/w500/6iRlztvFNl5l4ZIgemICTqBzLuA.jpg",
+      "synopsis": "Driven by revenge, an engineer finds himself caught in the twisted affection of a powerful man whose love is as dangerous as his hatred.",
+      "genres": [
+        "Drama"
+      ],
+      "original_language": "zh",
+      "providers": {
+        "streaming": [],
+        "rent": [],
+        "buy": []
+      },
+      "intake_date": "2026-12-11",
+      "networks": [
+        "GagaOOLala"
+      ],
+      "has_providers": false
+    },
+    "tv_270596": {
+      "title": "The Murder of JonBenét Ramsey",
+      "content_type": "limited_series",
+      "tmdb_id": 270596,
+      "status": "tracking",
+      "first_air_date": "2026-12-10",
+      "digital_date": "2026-12-10",
+      "episode_count": 6,
+      "runtime": null,
+      "poster": "https://image.tmdb.org/t/p/w500/2vFM9CuJEyiytSS9ni8X5dqtBBL.jpg",
+      "synopsis": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "original_language": "en",
+      "providers": {
+        "streaming": [],
+        "rent": [],
+        "buy": []
+      },
+      "intake_date": "2026-12-11",
+      "networks": [
+        "Netflix"
+      ],
+      "has_providers": false
+    },
+    "tv_345210": {
+      "title": "Overkill: What Happened to Todd Stermer?",
+      "content_type": "limited_series",
+      "tmdb_id": 345210,
+      "status": "tracking",
+      "first_air_date": "2026-12-09",
+      "digital_date": "2026-12-09",
+      "episode_count": 3,
+      "runtime": null,
+      "poster": "https://image.tmdb.org/t/p/w500/zccrDxyGI2Jb2iVNXRk3wzXHdSm.jpg",
+      "synopsis": "A family in turmoil. Suspicion at every turn. And a house divided. When a beloved husband is burned alive, his wife swears it’s an accident, and the family is left bitterly torn apart over who’s to blame.",
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "original_language": "en",
+      "providers": {
+        "streaming": [],
+        "rent": [],
+        "buy": []
+      },
+      "intake_date": "2026-12-11",
+      "networks": [
+        "Hulu"
+      ],
+      "has_providers": false
+    },
+    "tv_342191": {
+      "title": "No XX, No Exit",
+      "content_type": "limited_series",
+      "tmdb_id": 342191,
+      "status": "tracking",
+      "first_air_date": "2026-12-06",
+      "digital_date": "2026-12-06",
+      "episode_count": 2,
+      "runtime": null,
+      "poster": "https://image.tmdb.org/t/p/w500/hxACFCmOCu5c7tXIRMM1vMFGjzg.jpg",
+      "synopsis": "In this project, YouTuber Nam Gyu and their real-life partner will star together. As the two have built a solid chemistry by supporting each other on acting sets for a long time, this upcoming project is expected to be more immersive and highly anticipated than ever.",
+      "genres": [
+        "Drama"
+      ],
+      "original_language": "ko",
+      "providers": {
+        "streaming": [],
+        "rent": [],
+        "buy": []
+      },
+      "intake_date": "2026-12-11",
+      "networks": [
+        "LIKEY"
+      ],
+      "has_providers": false
+    },
+    "tv_344564": {
+      "title": "Smile Clinic",
+      "content_type": "limited_series",
+      "tmdb_id": 344564,
+      "status": "tracking",
+      "first_air_date": "2026-12-03",
+      "digital_date": "2026-12-03",
+      "episode_count": 2,
+      "runtime": null,
+      "poster": "https://image.tmdb.org/t/p/w500/1rIKubfWScLzzzzK9fQAGFtoTAc.jpg",
+      "synopsis": "",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "original_language": "ko",
+      "providers": {
+        "streaming": [],
+        "rent": [],
+        "buy": []
+      },
+      "intake_date": "2026-12-11",
+      "networks": [
+        "Coupang Play"
+      ],
+      "has_providers": false
+    },
+    "tv_343879": {
+      "title": "Tulisa: The Reckoning",
+      "content_type": "limited_series",
+      "tmdb_id": 343879,
+      "status": "tracking",
+      "first_air_date": "2026-11-26",
+      "digital_date": "2026-11-26",
+      "episode_count": 3,
+      "runtime": null,
+      "poster": "https://image.tmdb.org/t/p/w500/v17uOZludQL3u05o3Jc3dkPly1C.jpg",
+      "synopsis": "Follows former pop star and X Factor judge Tulisa as she reflects on her rise to fame with N-Dubz, the tabloid scandal that destroyed her career, and her campaign for media regulation reform.",
+      "genres": [],
+      "original_language": "en",
+      "providers": {
+        "streaming": [],
+        "rent": [],
+        "buy": []
+      },
+      "intake_date": "2026-12-11",
+      "networks": [
+        "Paramount+"
       ],
       "has_providers": false
     }
