@@ -1,16 +1,16 @@
 {
-  "timestamp": "2026-12-11T00:40:36.779808",
+  "timestamp": "2026-12-12T00:52:43.762034",
   "operation": "eventive_scan_pipeline",
   "stats": {
-    "festivals_scanned": 133,
-    "festivals_with_films": 128,
+    "festivals_scanned": 132,
+    "festivals_with_films": 127,
     "festivals_failed": 47,
-    "total_films_indexed": 2325,
+    "total_films_indexed": 2286,
     "expired_filtered": 0,
-    "unique_active": 1675,
+    "unique_active": 1646,
     "tracking_matches": 104,
-    "wall_matches": 44,
-    "new_cached": 94,
+    "wall_matches": 46,
+    "new_cached": 96,
     "skipped_undated": 54
   },
   "tracking_matches": [
@@ -250,9 +250,9 @@
       "link": "https://watch.eventive.org/holehead2026/play/6af271a84bc1b8ef2e39a969",
       "start": "2026-12-11T03:00:00.000Z",
       "end": "2026-12-13T05:00:00.000Z",
-      "status": "upcoming",
+      "status": "active",
       "match_tier": 1,
-      "nrw_status": "tracking"
+      "nrw_status": "available"
     },
     {
       "movie_id": "1368314",
@@ -431,6 +431,18 @@
       "start": "2026-12-02T18:30:00.000Z",
       "end": "2026-12-13T18:29:00.000Z",
       "status": "active",
+      "match_tier": 1,
+      "nrw_status": "available"
+    },
+    {
+      "movie_id": "1555749",
+      "nrw_title": "Fragments of Herstory",
+      "eventive_title": "Fragments of Herstory",
+      "festival": "IDA Documentary Screening Series 2026",
+      "link": "https://watch.eventive.org/idascreeningseries26/play/6b1b32af2a8e8c7facc94aee",
+      "start": "2026-12-12T20:00:00.000Z",
+      "end": "2026-12-19T20:00:00.000Z",
+      "status": "upcoming",
       "match_tier": 1,
       "nrw_status": "available"
     },
@@ -697,18 +709,6 @@
       "status": "upcoming",
       "match_tier": 1,
       "nrw_status": "available"
-    },
-    {
-      "movie_id": "1162053",
-      "nrw_title": "Out of Order",
-      "eventive_title": "Out of Order",
-      "festival": "CinemaDanube",
-      "link": "https://watch.eventive.org/cinemadanube/play/68cc2cb0fbf0fc260b1fef0c",
-      "start": "",
-      "end": "",
-      "status": "active",
-      "match_tier": 1,
-      "nrw_status": "tracking"
     },
     {
       "movie_id": "1627513",
@@ -1119,6 +1119,18 @@
       "nrw_status": "tracking"
     },
     {
+      "movie_id": "1162053",
+      "nrw_title": "Out of Order",
+      "eventive_title": "Out of Order",
+      "festival": "CinemaDanube",
+      "link": "https://watch.eventive.org/cinemadanube/play/68cc2cb0fbf0fc260b1fef0c",
+      "start": "",
+      "end": "",
+      "status": "active",
+      "match_tier": 1,
+      "nrw_status": "tracking"
+    },
+    {
       "movie_id": "1591027",
       "nrw_title": "Tadaima",
       "eventive_title": "Tadaima",
@@ -1247,18 +1259,6 @@
       "start": "",
       "end": "",
       "status": "active",
-      "match_tier": 1,
-      "nrw_status": "tracking"
-    },
-    {
-      "movie_id": "1555749",
-      "nrw_title": "Fragments of Herstory",
-      "eventive_title": "Fragments of Herstory",
-      "festival": "IDA Documentary Screening Series 2026",
-      "link": "https://watch.eventive.org/idascreeningseries26/play/6b1b32af2a8e8c7facc94aee",
-      "start": "2026-12-11T20:00:00.000Z",
-      "end": "2026-12-18T20:00:00.000Z",
-      "status": "upcoming",
       "match_tier": 1,
       "nrw_status": "tracking"
     }
@@ -1457,6 +1457,18 @@
       "nrw_status": "available"
     },
     {
+      "movie_id": "1861018",
+      "nrw_title": "Openers",
+      "eventive_title": "Openers",
+      "festival": "23rd Annual Another Hole in the Head Film Festival",
+      "link": "https://watch.eventive.org/holehead2026/play/6af271a84bc1b8ef2e39a969",
+      "start": "2026-12-11T03:00:00.000Z",
+      "end": "2026-12-13T05:00:00.000Z",
+      "status": "active",
+      "match_tier": 1,
+      "nrw_status": "available"
+    },
+    {
       "movie_id": "1711194",
       "nrw_title": "Punk State",
       "eventive_title": "Punk State",
@@ -1573,6 +1585,18 @@
       "start": "2026-12-02T18:30:00.000Z",
       "end": "2026-12-13T18:29:00.000Z",
       "status": "active",
+      "match_tier": 1,
+      "nrw_status": "available"
+    },
+    {
+      "movie_id": "1555749",
+      "nrw_title": "Fragments of Herstory",
+      "eventive_title": "Fragments of Herstory",
+      "festival": "IDA Documentary Screening Series 2026",
+      "link": "https://watch.eventive.org/idascreeningseries26/play/6b1b32af2a8e8c7facc94aee",
+      "start": "2026-12-12T20:00:00.000Z",
+      "end": "2026-12-19T20:00:00.000Z",
+      "status": "upcoming",
       "match_tier": 1,
       "nrw_status": "available"
     },

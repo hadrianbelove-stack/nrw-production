@@ -1,20 +1,20 @@
 {
-  "timestamp": "2026-12-11T00:33:07.059482",
+  "timestamp": "2026-12-12T00:45:27.757647",
   "operation": "intake_premieres",
   "scan_window": {
-    "start_date": "2026-12-08",
-    "end_date": "2026-12-11",
-    "days_back": 3,
+    "start_date": "2026-12-10",
+    "end_date": "2026-12-12",
+    "days_back": 2,
     "mode": "incremental",
     "bootstrap": false
   },
   "results": {
-    "intaked": 84,
+    "intaked": 28,
     "pages_fetched": 14,
-    "total_results": 245,
-    "duplicates_skipped": 161,
+    "total_results": 231,
+    "duplicates_skipped": 203,
     "blocked_by_filter": 0,
-    "miniseries_intaked": 10,
-    "total_intaked": 94
+    "miniseries_intaked": 5,
+    "total_intaked": 33
   }
 }

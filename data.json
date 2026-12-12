@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T01:16:49.378064",
-  "count": 1201,
+  "generated_at": "2026-12-12T01:24:13.481208",
+  "count": 1193,
   "movies": [
     {
       "id": "1386749",
@@ -235,7 +235,7 @@
         "available_start": "2026-12-11",
         "available_end": "2026-12-13",
         "discovered": "2026-12-11",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -395,7 +395,21 @@
             "service": "Amazon",
             "link": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.9a769004-2864-4992-9267-6e73ac50c661&tag=nrw04-20",
             "rent_price": "$4.99",
+            "price": "$4.99",
+            "buy_price": "$6.99"
+          },
+          {
+            "service": "Fandango",
+            "link": "https://athome.fandango.com/content/browse/details/Donostia/5247377",
+            "rent_price": "$4.99",
+            "buy_price": "$6.99",
             "price": "$4.99"
+          }
+        ],
+        "streaming": [
+          {
+            "service": "Hoopla",
+            "link": "https://www.hoopladigital.com/title/20294887?utm_source=justwatch"
           }
         ]
       },
@@ -452,7 +466,8 @@
         "auto_categorized": true,
         "manual_override": null
       },
-      "featured": false
+      "featured": false,
+      "_watch_links_verified": "2026-12-12T01:19:25.045887"
     },
     {
       "id": "1770811",
@@ -490,7 +505,21 @@
             "service": "Amazon",
             "link": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.042c154b-7ddb-4a46-b907-3a82c2b56a89&tag=nrw04-20",
             "rent_price": "$4.99",
+            "price": "$4.99",
+            "buy_price": "$6.99"
+          },
+          {
+            "service": "Fandango",
+            "link": "https://athome.fandango.com/content/browse/details/A-Mother-for-an-Hour/5247374",
+            "rent_price": "$4.99",
+            "buy_price": "$6.99",
             "price": "$4.99"
+          }
+        ],
+        "streaming": [
+          {
+            "service": "Hoopla",
+            "link": "https://www.hoopladigital.com/title/20294888?utm_source=justwatch"
           }
         ]
       },
@@ -550,7 +579,8 @@
         "auto_categorized": true,
         "manual_override": null
       },
-      "featured": false
+      "featured": false,
+      "_watch_links_verified": "2026-12-12T01:19:25.589231"
     },
     {
       "id": "1733518",
@@ -975,7 +1005,7 @@
     {
       "id": "1555749",
       "title": "Fragments of Herstory",
-      "digital_date": "2026-12-11",
+      "digital_date": "2026-12-12",
       "bootstrap_date": false,
       "manually_corrected": false,
       "synopsis": "The film begins with a conversation with the grandmother, tracing back the gentle, intricate, bittersweet, and hard-to-express emotions between mother and daughter. It moves between the reality of daily life and the imagined scenes from memories.",
@@ -1029,13 +1059,23 @@
         "is_foreign": true,
         "is_staff_pick": false,
         "is_restoration": false,
-        "is_virtual_screening": false,
+        "is_virtual_screening": true,
         "is_series": false,
         "is_documentary": true,
         "auto_categorized": true,
         "manual_override": null
       },
-      "featured": false
+      "featured": false,
+      "virtual_screening_info": {
+        "platform": "Eventive",
+        "screening_slug": "idascreeningseries26",
+        "screening_name": "IDA Documentary Screening Series 2026",
+        "available_start": "2026-12-12",
+        "available_end": "2026-12-19",
+        "discovered": "2026-12-12",
+        "last_checked": "2026-12-12",
+        "status": "active"
+      }
     },
     {
       "id": "tv_338215",
@@ -10437,7 +10477,7 @@
         "available_start": "2026-12-01",
         "available_end": "2026-12-21",
         "discovered": "2026-12-03",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -19084,7 +19124,7 @@
     {
       "id": "1778180",
       "title": "House of Street Culture",
-      "digital_date": "2026-12-08",
+      "digital_date": "2026-12-09",
       "bootstrap_date": false,
       "manually_corrected": false,
       "synopsis": "A film about helping Ukrainians during the war, youth, the transformation of an abandoned palace of culture into a modern cultural and social space of street cultures, volunteering, the culture of memory, a European title and a big performance on the stage of the Lviv National Opera.",
@@ -19155,10 +19195,10 @@
         "platform": "Eventive",
         "screening_slug": "hallelujahfilmfestival",
         "screening_name": "Hallelujah Film Festival",
-        "available_start": "2026-12-08",
+        "available_start": "2026-12-09",
         "available_end": "2026-12-14",
         "discovered": "2026-11-23",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -19262,8 +19302,8 @@
         "manual_override": null
       },
       "featured": false,
-      "_trailer_retry_count": 4,
-      "_trailer_last_retry": "2026-12-04T17:12:39.558338"
+      "_trailer_retry_count": 5,
+      "_trailer_last_retry": "2026-12-12T01:24:06.180358"
     },
     {
       "id": "1583312",
@@ -20201,6 +20241,12 @@
             "buy_price": "$14.99",
             "price": "$5.99"
           }
+        ],
+        "streaming": [
+          {
+            "service": "Eventive",
+            "link": "https://watch.aarp.org/aarpondemand/play/6b172eea107802b5c686a6f5"
+          }
         ]
       },
       "pre_order_links": [],
@@ -20266,7 +20312,8 @@
       },
       "featured": false,
       "_rt_retry_count": 3,
-      "_rt_last_retry": "2026-11-24T12:18:57.024720"
+      "_rt_last_retry": "2026-11-24T12:18:57.024720",
+      "_watch_links_verified": "2026-12-12T01:21:24.494946"
     },
     {
       "id": "1294189",
@@ -20473,7 +20520,7 @@
         "available_start": "2026-12-01",
         "available_end": "2026-12-21",
         "discovered": "2026-11-21",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -20923,7 +20970,7 @@
         "available_start": "2026-12-01",
         "available_end": "2026-12-21",
         "discovered": "2026-11-21",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -21269,7 +21316,7 @@
         "available_start": "2026-12-01",
         "available_end": "2026-12-21",
         "discovered": "2026-11-21",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -23637,7 +23684,7 @@
           {
             "service": "Eventive",
             "link": "https://watch.eventive.org/chasinghomefilm/play/6a786a836cb3ade9e5e10c21",
-            "rent_price": "$13.01",
+            "rent_price": "$12.99",
             "price": "$13.16"
           },
           {
@@ -23713,7 +23760,7 @@
         "manual_override": null
       },
       "featured": false,
-      "_watch_links_verified": "2026-12-11T01:13:45.846128"
+      "_watch_links_verified": "2026-12-12T01:21:40.443515"
     },
     {
       "id": "1368337",
@@ -25712,7 +25759,7 @@
         "available_start": null,
         "available_end": null,
         "discovered": "2026-11-20",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -25818,7 +25865,7 @@
         "available_start": "2026-12-02",
         "available_end": "2027-01-01",
         "discovered": "2026-11-20",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -27435,75 +27482,6 @@
       ]
     },
     {
-      "id": "1015887",
-      "title": "Red Snow",
-      "digital_date": "2026-12-11",
-      "bootstrap_date": false,
-      "manually_corrected": false,
-      "synopsis": "In Finland, sixteen-year-old emo teen Johanna dreams of a glittering Twilight vampire prince. What she gets instead is Martti — a balding, beer-bellied 49-year-old bloodsucker who slips into a Santa suit to gain entry to homes and devour entire families. When Johanna crosses paths with Martti on Christmas Eve, she thinks her dark fairy tale has come true. But instead of eternal romance, she finds herself trapped in a bloody and horrific nightmare of aging masculine toxicity, family trauma, and festive slaughter. By morning, the snow will turn red.",
-      "genres": [
-        "Horror",
-        "Comedy"
-      ],
-      "runtime": 92,
-      "year": 2026,
-      "rt_score": null,
-      "providers": {},
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Red_Snow_(2026_film)",
-        "trailer": null,
-        "rt": null
-      },
-      "watch_links": {},
-      "pre_order_links": [
-        {
-          "service": "Amazon",
-          "link": "https://www.amazon.com/gp/video/detail/B09LTYNM2R",
-          "type": "pre_order"
-        }
-      ],
-      "_enrichment_status": "pending",
-      "_discovered_at": "2026-11-19T17:12:27.455735",
-      "_tmdb_fetch_failed": false,
-      "_minimal_entry": false,
-      "poster": "https://image.tmdb.org/t/p/w500/xe43Kvbi10VSMeOgqblZfldTqA7.jpg",
-      "studio": "Bufo",
-      "budget": 0,
-      "country": "Finland",
-      "original_language": "fi",
-      "original_title": "Punaista lunta",
-      "display_title": "Red Snow (Punaista lunta)",
-      "crew": {
-        "director": "Ilja Rautsi",
-        "cast": [
-          "Hannu-Pekka Björkman",
-          "Anni Iikkanen",
-          "Tommi Korpela",
-          "Krista Kosonen",
-          "Kari Hietalahti"
-        ]
-      },
-      "_discovery_source": "tmdb_type4",
-      "_is_preorder": true,
-      "_enrichment_attempts": 0,
-      "reissue_label": null,
-      "_reissue": false,
-      "filters": {
-        "is_indie": false,
-        "is_foreign": true,
-        "is_staff_pick": false,
-        "is_restoration": false,
-        "is_virtual_screening": false,
-        "is_series": false,
-        "is_documentary": false,
-        "auto_categorized": true,
-        "manual_override": null
-      },
-      "featured": false,
-      "hidden": true,
-      "_preorder_unconfirmed": true
-    },
-    {
       "id": "1643104",
       "title": "One Night Out with Alan Cumming",
       "digital_date": "2026-11-19",
@@ -28452,7 +28430,7 @@
         "available_start": "2027-01-22",
         "available_end": "2027-02-01",
         "discovered": "2026-11-19",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "_is_preorder": true,
@@ -38704,7 +38682,7 @@
         "available_start": "2026-12-01",
         "available_end": "2026-12-21",
         "discovered": "2026-11-12",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -38802,7 +38780,7 @@
         "available_start": "2026-12-01",
         "available_end": "2026-12-21",
         "discovered": "2026-11-12",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -39533,7 +39511,7 @@
         "available_start": "2026-12-01",
         "available_end": "2026-12-21",
         "discovered": "2026-11-12",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -39836,7 +39814,7 @@
         "available_start": "2026-12-01",
         "available_end": "2026-12-21",
         "discovered": "2026-11-12",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -40050,7 +40028,7 @@
         "available_start": "2026-12-01",
         "available_end": "2026-12-21",
         "discovered": "2026-11-12",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -40153,7 +40131,7 @@
         "available_start": "2026-12-01",
         "available_end": "2026-12-21",
         "discovered": "2026-11-12",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -40704,6 +40682,13 @@
             "link": "https://watch.plex.tv/movie/the-beast-2026-1?utm_content=650f6e9e194fb9d2a636493c&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
             "rent_price": "$9.99",
             "price": "$14.99"
+          },
+          {
+            "service": "Fandango",
+            "link": "https://athome.fandango.com/content/browse/details/The-Beast/5253341",
+            "rent_price": "$9.99",
+            "buy_price": "$19.99",
+            "price": "$9.99"
           }
         ]
       },
@@ -40772,7 +40757,7 @@
         "manual_override": null
       },
       "featured": false,
-      "_watch_links_verified": "2026-12-08T20:24:46.116022"
+      "_watch_links_verified": "2026-12-12T01:23:03.536272"
     },
     {
       "id": "810413",
@@ -41331,7 +41316,7 @@
         "available_start": "2026-12-27",
         "available_end": "2027-01-01",
         "discovered": "2026-11-10",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -42437,7 +42422,7 @@
         "available_start": "2026-12-02",
         "available_end": "2027-01-01",
         "discovered": "2026-11-09",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -42684,7 +42669,7 @@
         "available_start": "2026-12-02",
         "available_end": "2026-12-16",
         "discovered": "2026-11-09",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -42876,7 +42861,7 @@
         "available_start": "2026-12-02",
         "available_end": "2026-12-16",
         "discovered": "2026-11-09",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -42979,7 +42964,7 @@
         "available_start": "2026-12-02",
         "available_end": "2026-12-16",
         "discovered": "2026-11-09",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -43483,7 +43468,7 @@
         "available_start": "2026-12-10",
         "available_end": "2026-12-13",
         "discovered": "2026-11-08",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -43583,7 +43568,7 @@
         "available_start": "2026-12-02",
         "available_end": "2027-01-01",
         "discovered": "2026-11-08",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -44362,7 +44347,7 @@
         "available_start": "2026-12-19",
         "available_end": "2026-12-27",
         "discovered": "2026-11-07",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -44580,7 +44565,7 @@
         "available_start": "2026-12-27",
         "available_end": "2027-01-01",
         "discovered": "2026-11-07",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -56198,7 +56183,7 @@
       "reissue_label": null,
       "_reissue": false,
       "filters": {
-        "is_indie": true,
+        "is_indie": false,
         "is_foreign": false,
         "is_staff_pick": false,
         "is_restoration": false,
@@ -65273,7 +65258,7 @@
         "available_start": "2026-11-27",
         "available_end": "2026-12-14",
         "discovered": "2026-10-25",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -66279,116 +66264,6 @@
       "hidden": true,
       "_rt_retry_count": 3,
       "_rt_last_retry": "2026-11-02T02:31:25.251447"
-    },
-    {
-      "id": "tv_295263",
-      "title": "Police in Love",
-      "digital_date": "2026-09-12",
-      "bootstrap_date": false,
-      "manually_corrected": false,
-      "synopsis": "A bickering inspector and his subordinate marry for six months to break a curse, but living together turns their fake marriage into real love.",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": null,
-      "year": 2026,
-      "rt_score": null,
-      "providers": {
-        "rent": [],
-        "buy": [],
-        "streaming": [
-          "WeTV"
-        ]
-      },
-      "links": {
-        "wikipedia": null,
-        "trailer": "https://www.youtube.com/watch?v=kTxlT5EcWtA",
-        "rt": null,
-        "justwatch": "https://www.justwatch.com/us/tv-show/police-in-love",
-        "cast_wiki": {
-          "Anan Wong": "https://en.wikipedia.org/wiki/Anan_Wong",
-          "Wanarat Ratsameerat": "https://en.wikipedia.org/wiki/Wanarat_Ratsameerat"
-        },
-        "imdb": "https://www.imdb.com/title/tt37511063/",
-        "letterboxd": "https://letterboxd.com/film/police-in-love",
-        "trailer_hosted": "https://f004.backblazeb2.com/file/NRW-TRAILERS/tv_295263.mp4",
-        "trailer_hosted_subs": "https://f004.backblazeb2.com/file/NRW-TRAILERS/tv_295263.en.vtt"
-      },
-      "watch_links": {
-        "streaming": [
-          {
-            "service": "WeTV",
-            "link": "https://wetv.vip/en/play/tn57v4wrc6xihiz-Police In Love/i4102e0u63n-亲爱的警督_01/?utm_source=just_watch"
-          }
-        ]
-      },
-      "pre_order_links": [],
-      "_enrichment_status": "completed",
-      "_discovered_at": "2026-10-24T12:38:14.184576",
-      "_tmdb_fetch_failed": false,
-      "_minimal_entry": false,
-      "content_type": "limited_series",
-      "episode_count": 12,
-      "networks": [
-        "WeTV"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/v8cSW3jnik7T5i3wS6Rj1PqmeAb.jpg",
-      "studio": "ARGENTIS",
-      "budget": 0,
-      "country": "TH",
-      "original_language": "th",
-      "original_title": "ที่รักสารวัตรเธียร์",
-      "display_title": "Police in Love (ที่รักสารวัตรเธียร์)",
-      "crew": {
-        "director": "Unknown",
-        "cast": [
-          "Anan Wong",
-          "Wanarat Ratsameerat",
-          "Nutchapol Cheevapanyaroj",
-          "Thapanat Athikompokin",
-          "Ronnakit Tantiwilai"
-        ]
-      },
-      "_discovery_source": "provider_availability_check",
-      "_enrichment_attempts": 1,
-      "_last_enrichment_attempt": "2026-10-24",
-      "imdb_rating": "8.8",
-      "letterboxd_score": null,
-      "keywords": [
-        "based on novel or book",
-        "romance",
-        "police inspector",
-        "boys' love (bl)"
-      ],
-      "_trailer_source": "gemini_playwright",
-      "_imdb_votes": 81,
-      "_digital_date_source": "first_air_date",
-      "_needs_review": false,
-      "is_slop": true,
-      "_slop_reason": "score:4(no_wiki,no_rt,good_imdb,no_rt_link)",
-      "_slop_confidence": "weak",
-      "status": "available",
-      "_enrichment_gaps": [
-        "rt_score",
-        "wikipedia",
-        "metacritic_score",
-        "letterboxd_score"
-      ],
-      "reissue_label": null,
-      "_reissue": false,
-      "filters": {
-        "is_indie": false,
-        "is_foreign": true,
-        "is_staff_pick": false,
-        "is_restoration": false,
-        "is_virtual_screening": false,
-        "is_series": true,
-        "is_documentary": false,
-        "auto_categorized": true,
-        "manual_override": null
-      },
-      "featured": false
     },
     {
       "id": "1773648",
@@ -75261,7 +75136,7 @@
         "screening_slug": "idascreeningseries26",
         "screening_name": "2026 IDA Documentary Screening Series",
         "available_start": "2026-12-11",
-        "available_end": "2026-12-19",
+        "available_end": "2026-12-23",
         "discovered": "2026-10-17",
         "last_checked": "2026-11-16",
         "status": "expired"
@@ -85788,7 +85663,7 @@
         "available_start": "2026-09-22",
         "available_end": "2027-01-22",
         "discovered": "2026-10-10",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -88218,7 +88093,7 @@
         "available_start": "2027-01-22",
         "available_end": "2027-02-01",
         "discovered": "2026-10-09",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -89011,7 +88886,7 @@
         "available_start": "2027-01-22",
         "available_end": "2027-02-01",
         "discovered": "2026-10-09",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -91353,7 +91228,7 @@
         "available_start": "2026-12-02",
         "available_end": "2026-12-13",
         "discovered": "2026-10-07",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -91462,7 +91337,7 @@
         "available_start": "2026-12-02",
         "available_end": "2026-12-13",
         "discovered": "2026-10-07",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -91561,7 +91436,7 @@
         "available_start": "2026-12-02",
         "available_end": "2026-12-13",
         "discovered": "2026-10-07",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -91659,7 +91534,7 @@
         "available_start": "2026-12-02",
         "available_end": "2026-12-13",
         "discovered": "2026-10-07",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -92564,7 +92439,7 @@
         "available_start": "2026-12-02",
         "available_end": "2026-12-13",
         "discovered": "2026-10-07",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -92793,7 +92668,7 @@
         "available_start": "2026-12-02",
         "available_end": "2026-12-13",
         "discovered": "2026-10-07",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -93017,7 +92892,7 @@
         "available_start": "2026-12-02",
         "available_end": "2026-12-13",
         "discovered": "2026-10-07",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -102553,7 +102428,7 @@
         "screening_slug": "idascreeningseries26",
         "screening_name": "2026 IDA Documentary Screening Series",
         "available_start": "2026-12-11",
-        "available_end": "2026-12-19",
+        "available_end": "2026-12-23",
         "discovered": "2026-10-01",
         "last_checked": "2026-11-16",
         "status": "expired"
@@ -103814,6 +103689,13 @@
             "rent_price": "$2.99",
             "buy_price": "$9.99",
             "price": "$2.99"
+          },
+          {
+            "service": "Apple TV",
+            "link": "https://tv.apple.com/us/movie/loving-karma/umc.cmc.3de2btjp8hlih3hxuo3na7zoz?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6839985028",
+            "rent_price": "$5.99",
+            "buy_price": "$9.99",
+            "price": "$5.99"
           }
         ]
       },
@@ -103878,7 +103760,8 @@
       },
       "featured": false,
       "_rt_retry_count": 3,
-      "_rt_last_retry": "2026-10-01T03:49:23.701276"
+      "_rt_last_retry": "2026-10-01T03:49:23.701276",
+      "_watch_links_verified": "2026-12-12T01:23:41.307328"
     },
     {
       "id": "1510055",
@@ -104064,7 +103947,7 @@
         "screening_slug": "idascreeningseries26",
         "screening_name": "2026 IDA Documentary Screening Series",
         "available_start": "2026-12-11",
-        "available_end": "2026-12-19",
+        "available_end": "2026-12-23",
         "discovered": "2026-09-30",
         "last_checked": "2026-11-15",
         "status": "expired"
@@ -112396,7 +112279,7 @@
         "screening_slug": "idascreeningseries26",
         "screening_name": "2026 IDA Documentary Screening Series",
         "available_start": "2026-12-11",
-        "available_end": "2026-12-19",
+        "available_end": "2026-12-23",
         "discovered": "2026-09-25",
         "last_checked": "2026-11-16",
         "status": "expired"
@@ -112672,6 +112555,27 @@
           {
             "service": "Eventive",
             "link": "https://watch.eventive.org/idascreeningseries26/play/6ab48b19e2449ea5720bb4a5"
+          },
+          {
+            "service": "Amazon",
+            "link": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.40d08e8e-d573-44c5-927b-a06719f5fd12&tag=nrw04-20",
+            "rent_price": "$6.99",
+            "buy_price": "$12.99",
+            "price": "$6.99"
+          },
+          {
+            "service": "Apple TV",
+            "link": "https://tv.apple.com/us/movie/who-killed-alex-odeh/umc.cmc.4eouvd4fookr2yxw042cet247?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6832725219",
+            "rent_price": "$6.99",
+            "buy_price": "$12.99",
+            "price": "$6.99"
+          },
+          {
+            "service": "Fandango",
+            "link": "https://athome.fandango.com/content/browse/details/Who-Killed-Alex-Odeh-/5294549",
+            "rent_price": "$6.99",
+            "buy_price": "$12.99",
+            "price": "$6.99"
           }
         ]
       },
@@ -112719,7 +112623,7 @@
         "screening_slug": "idascreeningseries26",
         "screening_name": "2026 IDA Documentary Screening Series",
         "available_start": "2026-12-11",
-        "available_end": "2026-12-19",
+        "available_end": "2026-12-23",
         "discovered": "2026-09-25",
         "last_checked": "2026-11-15",
         "status": "expired"
@@ -112736,7 +112640,8 @@
         "manual_override": null
       },
       "featured": false,
-      "hidden": true
+      "hidden": true,
+      "_watch_links_verified": "2026-12-12T01:23:43.305022"
     },
     {
       "id": "1591604",
@@ -112921,7 +112826,7 @@
         "screening_slug": "idascreeningseries26",
         "screening_name": "2026 IDA Documentary Screening Series",
         "available_start": "2026-12-11",
-        "available_end": "2026-12-19",
+        "available_end": "2026-12-23",
         "discovered": "2026-09-25",
         "last_checked": "2026-11-15",
         "status": "expired"
@@ -113015,7 +112920,7 @@
         "screening_slug": "idascreeningseries26",
         "screening_name": "2026 IDA Documentary Screening Series",
         "available_start": "2026-12-11",
-        "available_end": "2026-12-19",
+        "available_end": "2026-12-23",
         "discovered": "2026-09-25",
         "last_checked": "2026-11-15",
         "status": "expired"
@@ -116552,7 +116457,7 @@
         "available_start": "2026-09-22",
         "available_end": "2027-01-22",
         "discovered": "2026-09-22",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -116646,7 +116551,7 @@
         "available_start": "2026-09-22",
         "available_end": "2027-01-22",
         "discovered": "2026-09-22",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -116745,7 +116650,7 @@
         "available_start": "2026-09-22",
         "available_end": "2027-01-22",
         "discovered": "2026-09-22",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -116871,7 +116776,7 @@
         "available_start": "2026-09-22",
         "available_end": "2027-01-22",
         "discovered": "2026-09-22",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -116968,7 +116873,7 @@
         "available_start": "2026-09-22",
         "available_end": "2027-01-22",
         "discovered": "2026-09-22",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -117373,7 +117278,7 @@
         "available_start": "2026-09-22",
         "available_end": "2027-01-22",
         "discovered": "2026-09-23",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       }
     },
@@ -117477,7 +117382,7 @@
         "available_start": "2026-09-22",
         "available_end": "2027-01-22",
         "discovered": "2026-09-22",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -127065,533 +126970,6 @@
       "_rt_last_retry": "2026-10-29T05:26:00.548342"
     },
     {
-      "id": "1408162",
-      "title": "Vishwanath & Sons",
-      "digital_date": "2026-09-12",
-      "bootstrap_date": false,
-      "manually_corrected": false,
-      "synopsis": "Sanjay Vishwanath is an acclaimed professional handgunner in his 40s with a major stake in fame and wealth. When he comes across a woman named Maddy in her 20s, their dynamic poses many issues that they must come to terms with.",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "runtime": 161,
-      "year": 2026,
-      "rt_score": null,
-      "providers": {
-        "rent": [],
-        "buy": [],
-        "streaming": [
-          "Netflix",
-          "Netflix Standard with Ads"
-        ]
-      },
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Vishwanath_%26_Sons",
-        "trailer": "https://www.youtube.com/watch?v=95xXBEsmWLU",
-        "rt": null,
-        "justwatch": "https://www.justwatch.com/us/movie/vishwanath-and-sons",
-        "cast_wiki": {
-          "Suriya": "https://en.wikipedia.org/wiki/Suriya",
-          "Mamitha Baiju": "https://en.wikipedia.org/wiki/Mamitha_Baiju",
-          "Radhika Sarathkumar": "https://en.wikipedia.org/wiki/Radikaa_Sarathkumar"
-        },
-        "imdb": "https://www.imdb.com/title/tt35836025/",
-        "letterboxd": "https://letterboxd.com/film/vishwanath-sons",
-        "director_wiki": "https://en.wikipedia.org/wiki/Venky_Atluri",
-        "trailer_hosted": "https://f004.backblazeb2.com/file/NRW-TRAILERS/1408162.mp4"
-      },
-      "watch_links": {
-        "streaming": [
-          {
-            "service": "Netflix",
-            "link": "https://www.netflix.com/title/82034837"
-          }
-        ]
-      },
-      "pre_order_links": [],
-      "_enrichment_status": "completed",
-      "_discovered_at": "2026-09-12T12:09:18.340557",
-      "_tmdb_fetch_failed": false,
-      "_minimal_entry": false,
-      "poster": "https://image.tmdb.org/t/p/w500/mLsvCffzpxxDwC7yVLJSLLjgzoq.jpg",
-      "studio": "Sithara Entertainments",
-      "budget": 0,
-      "country": "India",
-      "original_language": "ta",
-      "original_title": "விஸ்வநாத் & சன்ஸ்",
-      "display_title": "Vishwanath & Sons (விஸ்வநாத் & சன்ஸ்)",
-      "crew": {
-        "director": "Venky Atluri",
-        "cast": [
-          "Suriya",
-          "Mamitha Baiju",
-          "Radhika Sarathkumar",
-          "Raveena Tandon",
-          "Sunil"
-        ]
-      },
-      "_discovery_source": "provider_availability_check",
-      "_enrichment_attempts": 1,
-      "_last_enrichment_attempt": "2026-09-12",
-      "imdb_rating": "7.5",
-      "letterboxd_score": "3.2",
-      "keywords": [
-        "age-gap relationship"
-      ],
-      "_wiki_language_count": 3,
-      "_trailer_source": "gemini_playwright",
-      "_imdb_votes": 3400,
-      "_digital_date_source": "detection",
-      "_needs_review": false,
-      "is_slop": true,
-      "_slop_reason": "indian_cinema_no_crossover:ta",
-      "_slop_confidence": "strong",
-      "status": "available",
-      "_enrichment_gaps": [
-        "rt_score",
-        "metacritic_score"
-      ],
-      "reissue_label": null,
-      "_reissue": false,
-      "filters": {
-        "is_indie": false,
-        "is_foreign": true,
-        "is_staff_pick": false,
-        "is_restoration": false,
-        "is_virtual_screening": false,
-        "is_series": false,
-        "is_documentary": false,
-        "auto_categorized": true,
-        "manual_override": null
-      },
-      "featured": false,
-      "_rt_retry_count": 3,
-      "_rt_last_retry": "2026-09-13T03:00:54.092775"
-    },
-    {
-      "id": "1169516",
-      "title": "Welcome To The Jungle",
-      "digital_date": "2026-09-12",
-      "bootstrap_date": false,
-      "manually_corrected": false,
-      "synopsis": "A group of quirky characters gets stuck in a dangerous jungle during a chaotic mission. Filled with confusion, criminals, and hilarious situations, they must work together to survive and find their way out.",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Adventure"
-      ],
-      "runtime": 170,
-      "year": 2026,
-      "rt_score": "47%",
-      "providers": {
-        "rent": [],
-        "buy": [],
-        "streaming": [
-          "Hulu"
-        ]
-      },
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Welcome_to_the_Jungle_(2026_film)",
-        "trailer": "https://www.youtube.com/watch?v=1eW_7MUgse0",
-        "rt": "https://www.rottentomatoes.com/m/welcome_to_the_jungle_2026",
-        "justwatch": "https://www.justwatch.com/us/movie/welcome-to-the-jungle-2024",
-        "cast_wiki": {
-          "Akshay Kumar": "https://en.wikipedia.org/wiki/Akshay_Kumar",
-          "Suniel Shetty": "https://en.wikipedia.org/wiki/Suniel_Shetty",
-          "Arshad Warsi": "https://en.wikipedia.org/wiki/Arshad_Warsi"
-        },
-        "imdb": "https://www.imdb.com/title/tt28540171/",
-        "letterboxd": "https://letterboxd.com/film/welcome-to-the-jungle-2026",
-        "director_wiki": "https://en.wikipedia.org/wiki/Ahmed_Khan_(choreographer)",
-        "trailer_hosted": "https://f004.backblazeb2.com/file/NRW-TRAILERS/1169516.mp4",
-        "trailer_hosted_subs": "https://f004.backblazeb2.com/file/NRW-TRAILERS/1169516.en.vtt"
-      },
-      "watch_links": {
-        "streaming": [
-          {
-            "service": "Hulu",
-            "link": "https://www.hulu.com/watch/9c4390ef-07ed-4401-8b0d-681bde63390c"
-          }
-        ]
-      },
-      "pre_order_links": [],
-      "_enrichment_status": "completed",
-      "_discovered_at": "2026-09-12T12:09:17.642624",
-      "_tmdb_fetch_failed": false,
-      "_minimal_entry": false,
-      "poster": "https://image.tmdb.org/t/p/w500/1JlfUuvvX5xLP2LIDah4JhWUtTx.jpg",
-      "studio": "Base Industries Group",
-      "budget": 0,
-      "country": "India",
-      "original_language": "hi",
-      "original_title": "Welcome To The Jungle",
-      "display_title": "Welcome To The Jungle",
-      "crew": {
-        "director": "Ahmed Khan",
-        "cast": [
-          "Akshay Kumar",
-          "Suniel Shetty",
-          "Arshad Warsi",
-          "Jacqueline Fernandez",
-          "Disha Patani"
-        ]
-      },
-      "_discovery_source": "provider_availability_check",
-      "_enrichment_attempts": 1,
-      "_last_enrichment_attempt": "2026-09-12",
-      "imdb_rating": "4.0",
-      "letterboxd_score": "2.2",
-      "keywords": [],
-      "_wiki_language_count": 2,
-      "_trailer_source": "gemini_playwright",
-      "_imdb_votes": 23241,
-      "_digital_date_source": "detection",
-      "_needs_review": true,
-      "_quality_warnings": [
-        "Title matches original foreign title (language: hi): 'Welcome To The Jungle'"
-      ],
-      "is_slop": true,
-      "_slop_reason": "indian_cinema_no_crossover:hi",
-      "_slop_confidence": "strong",
-      "status": "available",
-      "_enrichment_gaps": [
-        "rt_score",
-        "metacritic_score"
-      ],
-      "reissue_label": null,
-      "_reissue": false,
-      "filters": {
-        "is_indie": false,
-        "is_foreign": true,
-        "is_staff_pick": false,
-        "is_restoration": false,
-        "is_virtual_screening": false,
-        "is_series": false,
-        "is_documentary": false,
-        "auto_categorized": true,
-        "manual_override": null
-      },
-      "featured": false
-    },
-    {
-      "id": "1636593",
-      "title": "Us in the End",
-      "digital_date": "2026-09-12",
-      "bootstrap_date": false,
-      "manually_corrected": false,
-      "synopsis": "Cisco and Cheska, a long-term couple, embark on a final \"break-up trip\" to decide whether to let go or fight for their relationship after years of growing apart due to conflicting ambitions.",
-      "genres": [
-        "Romance",
-        "Drama"
-      ],
-      "runtime": 103,
-      "year": 2026,
-      "rt_score": null,
-      "providers": {
-        "rent": [],
-        "buy": [],
-        "streaming": [
-          "Netflix"
-        ]
-      },
-      "links": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Tayo_sa_Wakas",
-        "trailer": "https://www.youtube.com/watch?v=E1kcUHGLlnI",
-        "rt": "https://www.rottentomatoes.com/m/us_in_the_end",
-        "justwatch": "https://www.justwatch.com/us/movie/tayo-sa-wakas",
-        "cast_wiki": {
-          "Belle Mariano": "https://en.wikipedia.org/wiki/Belle_Mariano",
-          "Donny Pangilinan": "https://en.wikipedia.org/wiki/Donny_Pangilinan",
-          "Epy Quizon": "https://en.wikipedia.org/wiki/Epy_Quizon"
-        },
-        "imdb": "https://www.imdb.com/title/tt39554253/",
-        "letterboxd": "https://letterboxd.com/film/us-in-the-end",
-        "director_wiki": "https://en.wikipedia.org/wiki/Cathy_Garcia-Sampana",
-        "trailer_hosted": "https://f004.backblazeb2.com/file/NRW-TRAILERS/1636593.mp4"
-      },
-      "watch_links": {
-        "streaming": [
-          {
-            "service": "Netflix",
-            "link": "https://www.netflix.com/title/82968729"
-          }
-        ]
-      },
-      "pre_order_links": [],
-      "_enrichment_status": "completed",
-      "_discovered_at": "2026-09-12T12:09:16.491447",
-      "_tmdb_fetch_failed": false,
-      "_minimal_entry": false,
-      "poster": "https://image.tmdb.org/t/p/w500/jWK3fep9bswDb6EuarNgoIihDBa.jpg",
-      "studio": "Star Cinema – ABS-CBN Film Productions",
-      "budget": 0,
-      "country": "Philippines",
-      "original_language": "tl",
-      "original_title": "Tayo sa Wakas",
-      "display_title": "Us in the End (Tayo sa Wakas)",
-      "crew": {
-        "director": "Cathy Garcia-Sampana",
-        "cast": [
-          "Belle Mariano",
-          "Donny Pangilinan",
-          "Epy Quizon",
-          "Joross Gamboa",
-          "Yayo Aguila"
-        ]
-      },
-      "_discovery_source": "provider_availability_check",
-      "_enrichment_attempts": 1,
-      "_last_enrichment_attempt": "2026-09-12",
-      "imdb_rating": "8.6",
-      "letterboxd_score": "3.2",
-      "keywords": [
-        "philippines"
-      ],
-      "_wiki_language_count": 1,
-      "_trailer_source": "tmdb_official",
-      "_imdb_votes": 90,
-      "_digital_date_source": "detection",
-      "_needs_review": false,
-      "_slop_reason": "score:0(no_rt,good_imdb,major_streamer:netflix)",
-      "_slop_confidence": "weak",
-      "status": "available",
-      "_enrichment_gaps": [
-        "rt_score",
-        "metacritic_score"
-      ],
-      "reissue_label": null,
-      "_reissue": false,
-      "filters": {
-        "is_indie": false,
-        "is_foreign": true,
-        "is_staff_pick": false,
-        "is_restoration": false,
-        "is_virtual_screening": false,
-        "is_series": false,
-        "is_documentary": false,
-        "auto_categorized": true,
-        "manual_override": null
-      },
-      "featured": false
-    },
-    {
-      "id": "1063020",
-      "title": "Emergency Interrogation Room: The Final",
-      "digital_date": "2026-09-12",
-      "bootstrap_date": false,
-      "manually_corrected": false,
-      "synopsis": "Movie based on the Emergency Interrogation Room series.",
-      "genres": [
-        "Crime"
-      ],
-      "runtime": 0,
-      "year": 2025,
-      "rt_score": null,
-      "providers": {
-        "rent": [],
-        "buy": [],
-        "streaming": [
-          "Amazon Prime Video",
-          "Amazon Prime Video with Ads"
-        ]
-      },
-      "links": {
-        "wikipedia": null,
-        "trailer": "https://www.youtube.com/watch?v=bXwZKbyGyOY",
-        "rt": "https://www.rottentomatoes.com/m/emergency_interrogation_room_the_final",
-        "justwatch": "https://www.justwatch.com/us/movie/kinkyu-torishirabeshitsu-onna-tomodachi",
-        "cast_wiki": {
-          "Yuki Amami": "https://en.wikipedia.org/wiki/Y%C5%ABki_Amami",
-          "Tetsushi Tanaka": "https://en.wikipedia.org/wiki/Tetsushi_Tanaka",
-          "Fumiyo Kohinata": "https://en.wikipedia.org/wiki/Fumiyo_Kohinata"
-        },
-        "imdb": "https://www.imdb.com/title/tt39310683/",
-        "letterboxd": "https://letterboxd.com/film/emergency-interrogation-room-the-final",
-        "trailer_hosted": "https://f004.backblazeb2.com/file/NRW-TRAILERS/1063020.mp4",
-        "trailer_hosted_subs": "https://f004.backblazeb2.com/file/NRW-TRAILERS/1063020.en.vtt"
-      },
-      "watch_links": {
-        "streaming": [
-          {
-            "service": "Amazon Prime Video",
-            "link": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.ad80a85d-3012-4cee-81cc-844364e3c73b"
-          }
-        ]
-      },
-      "pre_order_links": [],
-      "_enrichment_status": "completed",
-      "_discovered_at": "2026-09-12T12:09:13.785299",
-      "_tmdb_fetch_failed": false,
-      "_minimal_entry": false,
-      "poster": "https://image.tmdb.org/t/p/w500/qQHoGkpzO6KSOhUjJmEdNGuJt2z.jpg",
-      "studio": "TOHO",
-      "budget": 0,
-      "country": "Japan",
-      "original_language": "ja",
-      "original_title": "劇場版 緊急取調室 THE FINAL",
-      "display_title": "Emergency Interrogation Room: The Final",
-      "crew": {
-        "director": "Jôta Tsunehiro",
-        "cast": [
-          "Yuki Amami",
-          "Tetsushi Tanaka",
-          "Fumiyo Kohinata",
-          "Mokomichi Hayami",
-          "Kosuke Suzuki"
-        ]
-      },
-      "_discovery_source": "provider_availability_check",
-      "_enrichment_attempts": 1,
-      "_last_enrichment_attempt": "2026-09-12",
-      "imdb_rating": "6.6",
-      "letterboxd_score": null,
-      "keywords": [
-        "police interrogation",
-        "based on tv series",
-        "interrogation room"
-      ],
-      "_trailer_source": "gemini_playwright",
-      "_imdb_votes": 21,
-      "_digital_date_source": "detection",
-      "_needs_review": false,
-      "is_slop": true,
-      "_slop_reason": "score:4(no_wiki,no_rt,mid_imdb,major_streamer:amazon prime video)",
-      "_slop_confidence": "weak",
-      "status": "available",
-      "_enrichment_gaps": [
-        "rt_score",
-        "wikipedia",
-        "metacritic_score",
-        "letterboxd_score"
-      ],
-      "reissue_label": null,
-      "_reissue": false,
-      "filters": {
-        "is_indie": false,
-        "is_foreign": true,
-        "is_staff_pick": false,
-        "is_restoration": false,
-        "is_virtual_screening": false,
-        "is_series": false,
-        "is_documentary": false,
-        "auto_categorized": true,
-        "manual_override": null
-      },
-      "featured": false
-    },
-    {
-      "id": "1497831",
-      "title": "Memori",
-      "digital_date": "2026-09-12",
-      "bootstrap_date": false,
-      "manually_corrected": false,
-      "synopsis": "When a doctor is diagnosed with early onset Alzheimer's, his estranged son struggles to reconnect by reviving their shared memories, only to find the past harder to recover than expected. As both face personal upheavals, the family must confront pride, pain and lost time to rediscover the bond they thought they had lost forever.",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": 98,
-      "year": 2025,
-      "rt_score": null,
-      "providers": {
-        "rent": [
-          "Amazon Video"
-        ],
-        "buy": [
-          "Amazon Video"
-        ],
-        "streaming": []
-      },
-      "links": {
-        "wikipedia": null,
-        "trailer": "https://www.youtube.com/watch?v=z5MhkJtyxiw",
-        "rt": null,
-        "justwatch": "https://www.justwatch.com/us/movie/memori",
-        "cast_wiki": {
-          "Diana Danielle": "https://en.wikipedia.org/wiki/Diana_Danielle"
-        },
-        "imdb": "https://www.imdb.com/title/tt33097441/",
-        "letterboxd": "https://letterboxd.com/film/memori-2025",
-        "trailer_hosted": "https://f004.backblazeb2.com/file/NRW-TRAILERS/1497831.mp4",
-        "trailer_hosted_subs": "https://f004.backblazeb2.com/file/NRW-TRAILERS/1497831.en.vtt"
-      },
-      "watch_links": {
-        "vod": [
-          {
-            "service": "Amazon",
-            "link": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.153ee6df-e9bb-48f4-a778-0ff5ce3a80c9&tag=nrw04-20",
-            "rent_price": "$2.99",
-            "buy_price": "$9.99",
-            "price": "$2.99"
-          }
-        ]
-      },
-      "pre_order_links": [],
-      "_enrichment_status": "completed",
-      "_discovered_at": "2026-09-12T12:09:12.275391",
-      "_tmdb_fetch_failed": false,
-      "_minimal_entry": false,
-      "poster": "https://image.tmdb.org/t/p/w500/kCJHXNU2bZPh9U0jOE94n9aJyap.jpg",
-      "studio": "Creative Stew",
-      "budget": 0,
-      "country": "Malaysia",
-      "original_language": "ms",
-      "original_title": "Memori",
-      "display_title": "Memori",
-      "crew": {
-        "director": "Abid Hussain",
-        "cast": [
-          "Hilal Azman",
-          "Hisyam Hamid",
-          "Diana Danielle",
-          "Anas Ridzuan",
-          "Anand Rajaram"
-        ]
-      },
-      "_discovery_source": "provider_availability_check",
-      "_enrichment_attempts": 1,
-      "_last_enrichment_attempt": "2026-09-12",
-      "imdb_rating": "7.3",
-      "letterboxd_score": null,
-      "keywords": [
-        "son",
-        "alzheimer's disease"
-      ],
-      "_trailer_source": "gemini_playwright",
-      "_imdb_votes": 109,
-      "_digital_date_source": "detection",
-      "_needs_review": true,
-      "_quality_warnings": [
-        "Title matches original foreign title (language: ms): 'Memori'"
-      ],
-      "is_slop": true,
-      "_slop_reason": "score:4(no_wiki,no_rt,good_imdb,no_rt_link)",
-      "_slop_confidence": "weak",
-      "status": "available",
-      "_enrichment_gaps": [
-        "rt_score",
-        "wikipedia",
-        "metacritic_score",
-        "letterboxd_score"
-      ],
-      "reissue_label": null,
-      "_reissue": false,
-      "filters": {
-        "is_indie": false,
-        "is_foreign": true,
-        "is_staff_pick": false,
-        "is_restoration": false,
-        "is_virtual_screening": false,
-        "is_series": false,
-        "is_documentary": false,
-        "auto_categorized": true,
-        "manual_override": null
-      },
-      "featured": false,
-      "_rt_retry_count": 3,
-      "_rt_last_retry": "2026-09-13T03:00:54.092781"
-    },
-    {
       "id": "1530131",
       "title": "Sunshine Girls",
       "digital_date": "2026-11-20",
@@ -127698,114 +127076,6 @@
       "_quality_warnings": [
         "Service 'Amazon' not in TMDB providers for this title (TMDB has: ['eventive'])"
       ]
-    },
-    {
-      "id": "1701141",
-      "title": "Gator Face",
-      "digital_date": "2026-09-12",
-      "bootstrap_date": false,
-      "manually_corrected": false,
-      "synopsis": "A Florida vacation becomes a blood-soaked fight for survival when a group of friends are hunted through the swamps by a savage cult that feeds its victims to ravenous alligators in the name of an ancient reptilian god.",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "runtime": 80,
-      "year": 2026,
-      "rt_score": "100%",
-      "providers": {},
-      "links": {
-        "wikipedia": null,
-        "trailer": "https://www.youtube.com/watch?v=mvSxjFkBdK4",
-        "rt": "https://www.rottentomatoes.com/m/gator_face",
-        "imdb": "https://www.imdb.com/title/tt38630008/",
-        "letterboxd": "https://letterboxd.com/film/gator-face",
-        "director_wiki": "https://en.wikipedia.org/wiki/Padraig_Reynolds",
-        "trailer_hosted": "https://f004.backblazeb2.com/file/NRW-TRAILERS/1701141.mp4"
-      },
-      "watch_links": {
-        "vod": [
-          {
-            "service": "Amazon",
-            "link": "https://www.amazon.com/gp/video/detail/B0GXVKDQ15?tag=nrw04-20",
-            "rent_price": "$6.99",
-            "buy_price": "$12.99"
-          },
-          {
-            "service": "Fandango",
-            "link": "https://athome.fandango.com/content/browse/details/Gator-Face/5007808",
-            "rent_price": "$6.99",
-            "buy_price": "$12.99",
-            "price": "$6.99"
-          },
-          {
-            "service": "Apple TV",
-            "link": "https://tv.apple.com/us/movie/gator-face/umc.cmc.2bqx8f2e33t9lcabv3b3f8l4t?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6800135263",
-            "rent_price": "$5.99",
-            "buy_price": "$12.99",
-            "price": "$5.99"
-          }
-        ]
-      },
-      "_enrichment_status": "completed",
-      "_discovered_at": "2026-09-11T12:45:52.798977",
-      "_tmdb_fetch_failed": false,
-      "_minimal_entry": false,
-      "poster": "https://image.tmdb.org/t/p/w500/fM7S2VWp3yziqQwO9vNEu3Epb8v.jpg",
-      "studio": "Epic Pictures Group",
-      "budget": 0,
-      "country": "United States of America",
-      "original_language": "en",
-      "original_title": "Gator Face",
-      "display_title": "Gator Face",
-      "crew": {
-        "director": "Padraig Reynolds",
-        "cast": [
-          "Amariah Dionne",
-          "Tabitha Brownstone",
-          "Nicholas Kolasinski",
-          "Barron Regan",
-          "Ellie Shaddix"
-        ]
-      },
-      "_discovery_source": "tmdb_type4",
-      "_enrichment_attempts": 1,
-      "_last_enrichment_attempt": "2026-09-11",
-      "imdb_rating": "8.4",
-      "letterboxd_score": null,
-      "keywords": [
-        "alligator",
-        "swamp",
-        "religious cult",
-        "masked killer"
-      ],
-      "_trailer_source": "tmdb_official",
-      "_imdb_votes": 141,
-      "_digital_date_source": "tmdb_type4",
-      "_needs_review": false,
-      "_slop_reason": "score:1(no_wiki,good_imdb)",
-      "_slop_confidence": "weak",
-      "status": "available",
-      "_enrichment_gaps": [
-        "wikipedia",
-        "metacritic_score",
-        "letterboxd_score"
-      ],
-      "reissue_label": null,
-      "_reissue": false,
-      "filters": {
-        "is_indie": false,
-        "is_foreign": false,
-        "is_staff_pick": false,
-        "is_restoration": false,
-        "is_virtual_screening": false,
-        "is_series": false,
-        "is_documentary": false,
-        "auto_categorized": true,
-        "manual_override": null
-      },
-      "featured": false,
-      "_watch_links_verified": "2026-09-16T13:33:30.511211"
     },
     {
       "id": "1285895",
@@ -128723,7 +127993,7 @@
         "available_start": "2027-01-22",
         "available_end": "2027-02-01",
         "discovered": "2026-09-09",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -128913,7 +128183,7 @@
         "screening_slug": "idascreeningseries26",
         "screening_name": "2026 IDA Documentary Screening Series",
         "available_start": "2026-12-11",
-        "available_end": "2026-12-19",
+        "available_end": "2026-12-23",
         "discovered": "2026-09-09",
         "last_checked": "2026-11-15",
         "status": "expired"
@@ -132284,7 +131554,7 @@
         "available_start": "2026-12-13",
         "available_end": "2026-12-21",
         "discovered": "2026-08-09",
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-12",
         "status": "active"
       },
       "filters": {
@@ -135434,8 +134704,8 @@
   ],
   "latest_playlist_url": "https://www.youtube.com/playlist?list=PLFCewXXu8_tF9w50iumYcQPYseQ6qL7X7",
   "_metadata": {
-    "last_discovery_write": "2026-12-11T01:01:23.148607",
-    "discovery_count": 1221,
+    "last_discovery_write": "2026-12-12T01:14:33.939720",
+    "discovery_count": 1224,
     "schema_version": "2.0"
   }
 }

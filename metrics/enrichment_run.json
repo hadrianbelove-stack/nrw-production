@@ -1,17 +1,92 @@
 {
-  "timestamp": "2026-12-11T01:10:58.427332",
-  "movies_requested": 21,
-  "movies_enriched": 12,
-  "movies_deferred": 9,
+  "timestamp": "2026-12-12T01:19:19.474933",
+  "movies_requested": 24,
+  "movies_enriched": 0,
+  "movies_deferred": 24,
   "deferred_details": [
+    {
+      "title": "Red Snow",
+      "reason": "jw_revert:justwatch_no_match",
+      "digital_date": "2026-12-11",
+      "discovered_at": "2026-12-12T01:13:59.536171",
+      "discovery_source": "tmdb_type4",
+      "revert_count": 1,
+      "first_reverted_at": "2026-12-12",
+      "tmdb_platforms": []
+    },
+    {
+      "title": "As Good As Dead 2",
+      "reason": "jw_revert:justwatch_no_match",
+      "digital_date": "2026-12-11",
+      "discovered_at": "2026-12-12T01:14:04.786377",
+      "discovery_source": "tmdb_type4",
+      "revert_count": 1,
+      "first_reverted_at": "2026-12-12",
+      "tmdb_platforms": []
+    },
+    {
+      "title": "Proxies",
+      "reason": "jw_revert:justwatch_no_match",
+      "digital_date": "2026-12-11",
+      "discovered_at": "2026-12-12T01:14:05.423679",
+      "discovery_source": "tmdb_type4",
+      "revert_count": 1,
+      "first_reverted_at": "2026-12-12",
+      "tmdb_platforms": []
+    },
+    {
+      "title": "Bad Day",
+      "reason": "jw_revert:justwatch_no_match",
+      "digital_date": "2026-12-11",
+      "discovered_at": "2026-12-12T01:14:06.022504",
+      "discovery_source": "tmdb_type4",
+      "revert_count": 1,
+      "first_reverted_at": "2026-12-12",
+      "tmdb_platforms": []
+    },
+    {
+      "title": "Fixation",
+      "reason": "jw_revert:justwatch_no_match",
+      "digital_date": "2026-12-11",
+      "discovered_at": "2026-12-12T01:14:09.471058",
+      "discovery_source": "tmdb_type4",
+      "revert_count": 1,
+      "first_reverted_at": "2026-12-12",
+      "tmdb_platforms": []
+    },
+    {
+      "title": "The Murder of JonBen\u00e9t Ramsey",
+      "reason": "jw_revert:justwatch_no_match",
+      "digital_date": "2026-12-10",
+      "discovered_at": "2026-12-12T01:14:10.030317",
+      "discovery_source": "provider_availability_check",
+      "revert_count": 1,
+      "first_reverted_at": "2026-12-12",
+      "tmdb_platforms": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ]
+    },
+    {
+      "title": "Overkill: What Happened to Todd Stermer?",
+      "reason": "jw_revert:justwatch_no_match",
+      "digital_date": "2026-12-09",
+      "discovered_at": "2026-12-12T01:14:10.805187",
+      "discovery_source": "provider_availability_check",
+      "revert_count": 1,
+      "first_reverted_at": "2026-12-12",
+      "tmdb_platforms": [
+        "Hulu"
+      ]
+    },
     {
       "title": "The River",
       "reason": "jw_revert:justwatch_no_match",
       "digital_date": "2026-11-17",
-      "discovered_at": "2026-12-11T01:00:53.206899",
+      "discovered_at": "2026-12-12T01:14:12.046953",
       "discovery_source": "tmdb_type4",
-      "revert_count": 27,
-      "first_reverted_at": "2026-12-11",
+      "revert_count": 28,
+      "first_reverted_at": "2026-12-12",
       "tmdb_platforms": [
         "Eventive"
       ]
@@ -20,10 +95,10 @@
       "title": "Fleas",
       "reason": "jw_revert:justwatch_no_match",
       "digital_date": "2026-11-10",
-      "discovered_at": "2026-12-11T01:00:53.641018",
+      "discovered_at": "2026-12-12T01:14:12.420620",
       "discovery_source": "provider_availability_check",
-      "revert_count": 33,
-      "first_reverted_at": "2026-12-11",
+      "revert_count": 34,
+      "first_reverted_at": "2026-12-12",
       "tmdb_platforms": [
         "Eventive"
       ]
@@ -32,10 +107,10 @@
       "title": "Honorable",
       "reason": "jw_revert:justwatch_no_match",
       "digital_date": "2026-10-28",
-      "discovered_at": "2026-12-11T01:00:53.931901",
+      "discovered_at": "2026-12-12T01:14:12.906532",
       "discovery_source": "provider_availability_check",
-      "revert_count": 43,
-      "first_reverted_at": "2026-12-11",
+      "revert_count": 44,
+      "first_reverted_at": "2026-12-12",
       "tmdb_platforms": [
         "Eventive"
       ]
@@ -44,10 +119,10 @@
       "title": "We Are Not Invisible: Doulas and the Work of Survival",
       "reason": "jw_revert:justwatch_no_match",
       "digital_date": "2026-10-11",
-      "discovered_at": "2026-12-11T01:00:54.342512",
+      "discovered_at": "2026-12-12T01:14:13.281573",
       "discovery_source": "provider_availability_check",
-      "revert_count": 59,
-      "first_reverted_at": "2026-12-11",
+      "revert_count": 60,
+      "first_reverted_at": "2026-12-12",
       "tmdb_platforms": [
         "Eventive"
       ]
@@ -56,10 +131,10 @@
       "title": "PHINDA",
       "reason": "jw_revert:justwatch_no_match",
       "digital_date": "2026-10-11",
-      "discovered_at": "2026-12-11T01:00:54.660939",
+      "discovered_at": "2026-12-12T01:14:13.775917",
       "discovery_source": "provider_availability_check",
-      "revert_count": 59,
-      "first_reverted_at": "2026-12-11",
+      "revert_count": 60,
+      "first_reverted_at": "2026-12-12",
       "tmdb_platforms": [
         "Eventive"
       ]
@@ -68,10 +143,10 @@
       "title": "Fork in the Road",
       "reason": "jw_revert:justwatch_no_match",
       "digital_date": "2026-10-10",
-      "discovered_at": "2026-12-11T01:00:55.079812",
+      "discovered_at": "2026-12-12T01:14:14.155167",
       "discovery_source": "provider_availability_check",
-      "revert_count": 60,
-      "first_reverted_at": "2026-12-11",
+      "revert_count": 61,
+      "first_reverted_at": "2026-12-12",
       "tmdb_platforms": [
         "Eventive"
       ]
@@ -80,10 +155,10 @@
       "title": "The Protectors",
       "reason": "jw_revert:justwatch_no_match",
       "digital_date": "2026-10-10",
-      "discovered_at": "2026-12-11T01:00:55.374682",
+      "discovered_at": "2026-12-12T01:14:14.513978",
       "discovery_source": "provider_availability_check",
-      "revert_count": 60,
-      "first_reverted_at": "2026-12-11",
+      "revert_count": 61,
+      "first_reverted_at": "2026-12-12",
       "tmdb_platforms": [
         "Eventive"
       ]
@@ -92,26 +167,128 @@
       "title": "Big Break",
       "reason": "jw_revert:justwatch_no_match",
       "digital_date": "2026-06-18",
-      "discovered_at": "2026-12-11T01:00:55.930564",
+      "discovered_at": "2026-12-12T01:14:15.205843",
       "discovery_source": "tmdb_type4",
-      "revert_count": 78,
-      "first_reverted_at": "2026-12-11",
+      "revert_count": 79,
+      "first_reverted_at": "2026-12-12",
       "tmdb_platforms": [
         "Eventive"
       ]
     },
     {
-      "title": "Fragments of Herstory",
-      "reason": "under_60min",
-      "digital_date": "2026-12-11",
-      "discovered_at": "2026-12-11T01:00:59.362178",
+      "title": "Curse of the Shark",
+      "reason": "jw_revert:justwatch_no_match",
+      "digital_date": "2026-12-12",
+      "discovered_at": "2026-12-12T01:14:24.349117",
       "discovery_source": "provider_availability_check",
-      "revert_count": 0,
-      "first_reverted_at": "",
+      "revert_count": 1,
+      "first_reverted_at": "2026-12-12",
+      "tmdb_platforms": [
+        "Amazon Video",
+        "Fandango At Home"
+      ]
+    },
+    {
+      "title": "Virtuous Women",
+      "reason": "jw_revert:justwatch_no_match",
+      "digital_date": "2026-12-12",
+      "discovered_at": "2026-12-12T01:14:25.579930",
+      "discovery_source": "provider_availability_check",
+      "revert_count": 1,
+      "first_reverted_at": "2026-12-12",
+      "tmdb_platforms": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ]
+    },
+    {
+      "title": "Nayyi Navelli",
+      "reason": "jw_revert:justwatch_no_match",
+      "digital_date": "2026-12-12",
+      "discovered_at": "2026-12-12T01:14:26.132712",
+      "discovery_source": "provider_availability_check",
+      "revert_count": 1,
+      "first_reverted_at": "2026-12-12",
+      "tmdb_platforms": [
+        "Amazon Prime Video",
+        "Amazon Prime Video with Ads"
+      ]
+    },
+    {
+      "title": "Prahaar: The Untold Story of Ujjwal Nikam",
+      "reason": "jw_revert:justwatch_no_match",
+      "digital_date": "2026-12-12",
+      "discovered_at": "2026-12-12T01:14:26.771148",
+      "discovery_source": "provider_availability_check",
+      "revert_count": 1,
+      "first_reverted_at": "2026-12-12",
+      "tmdb_platforms": [
+        "Netflix"
+      ]
+    },
+    {
+      "title": "DNK",
+      "reason": "jw_revert:justwatch_no_match",
+      "digital_date": "2026-12-12",
+      "discovered_at": "2026-12-12T01:14:27.878652",
+      "discovery_source": "provider_availability_check",
+      "revert_count": 1,
+      "first_reverted_at": "2026-12-12",
+      "tmdb_platforms": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ]
+    },
+    {
+      "title": "John Doe",
+      "reason": "jw_revert:justwatch_no_match",
+      "digital_date": "2026-12-12",
+      "discovered_at": "2026-12-12T01:14:28.429430",
+      "discovery_source": "provider_availability_check",
+      "revert_count": 1,
+      "first_reverted_at": "2026-12-12",
+      "tmdb_platforms": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ]
+    },
+    {
+      "title": "A Christmas Cookie Caper: A Puzzle Time Mystery",
+      "reason": "jw_revert:justwatch_no_match",
+      "digital_date": "2026-12-12",
+      "discovered_at": "2026-12-12T01:14:32.671278",
+      "discovery_source": "provider_availability_check",
+      "revert_count": 1,
+      "first_reverted_at": "2026-12-12",
+      "tmdb_platforms": [
+        "Amazon Video"
+      ]
+    },
+    {
+      "title": "Bhogi",
+      "reason": "jw_revert:justwatch_no_match",
+      "digital_date": "2026-12-12",
+      "discovered_at": "2026-12-12T01:14:33.204556",
+      "discovery_source": "provider_availability_check",
+      "revert_count": 1,
+      "first_reverted_at": "2026-12-12",
+      "tmdb_platforms": [
+        "Amazon Prime Video",
+        "Amazon Prime Video with Ads"
+      ]
+    },
+    {
+      "title": "the eternal sunshine diaries: the making of the tour",
+      "reason": "jw_revert:justwatch_no_match",
+      "digital_date": "2026-12-11",
+      "discovered_at": "2026-12-12T01:14:33.939709",
+      "discovery_source": "tmdb_type4",
+      "revert_count": 1,
+      "first_reverted_at": "2026-12-12",
       "tmdb_platforms": []
     }
   ],
-  "enrichment_duration_seconds": 573.77,
+  "enrichment_duration_seconds": 283.11,
   "error_details": [],
   "total_errors": 0
 }
